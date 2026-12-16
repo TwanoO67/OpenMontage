@@ -307,3 +307,16 @@ valide (« très bien jusqu'à 38 s »), et ne remplace que les plans signalés,
   - Chapitres GoPro : n'utilise pas `-f concat -ss` pour extraire (lent, erreurs HEVC). Calcule le chapitre et l'offset local à partir des durées cumulées.
 - **Règle de validation efficace avec la GoPro** : frappe ou contre visible au filet, ballon qui ne revient pas, PUIS regroupement ou bras levés de notre équipe dans les 2 à 6 s (bande de 6 s à 2 i/s). Si l'échange continue, ce n'est pas le point final.
 - **`net_crop.py`** coupe le haut de l'image. Il ne convient pas aux caméras basses où le filet est en bas du cadre.
+
+## 10. Leçons du projet sm3-haguenau-coupe (iPhone dans l'axe du filet + GoPro au poteau, 4 sets, nuit en autonomie)
+
+Méthode qui a marché, de bout en bout sans le joueur (scripts dans `projects/sm3-haguenau-coupe/artifacts/`) :
+1. **Bornes des sets = sessions GoPro.** La GoPro est relancée à chaque pause : sa session k = le set k. Les heures de la feuille (« Début/Fin ») et les grands silences de sifflets sont moins fiables : un découpage du set 4 décalé de 3 min a fait perdre ses 6 premiers points.
+2. **Sifflets : prendre l'audio de la GoPro** (près de l'arbitre), seuil au 98e percentile : ~2 sifflets par point. Sur l'iPhone, la moitié manquait.
+3. **Les agents ne savent PAS dire qui gagne un point** sur ces plans (encore confirmé : 4 agents Sonnet, ~600 k tokens, 80 à 90 % de « SEL ») : les deux équipes se regroupent après chaque point. Ne leur demande pas le gagnant.
+4. **Ce qu'ils savent faire** sur une planche « intervalle entier » (16 images GoPro réparties du service au service suivant + 8 iPhone, `make_strips2.py`, ~1 000 tokens) : repérer les **temps morts**, les **fins de set**, les intervalles qui contiennent **deux échanges** (service manqué par la détection) et les célébrations fortes.
+5. **Recalage par comptage** (`align3.py`) : chaque intervalle contient 0, 1, 2 ou 3 échanges ; programmation dynamique contrainte par le total officiel et surtout par les **temps morts de la feuille** (on sait après quel point chacun a eu lieu). Les 13 temps morts du match sont tombés juste.
+6. **Choix des actions** : classer nos points gagnés par les cris du public (iPhone, 300-2500 Hz, max dans la fenêtre du point), puis **valider soi-même** (Opus) une planche par candidat, 18 GoPro + 6 iPhone de -9 s à +1,5 s du pic (`make_check.py`, ~1 800 tokens). Environ 1 candidat sur 3 est un temps mort ou un échange illisible ; les bons sont de longs échanges, des attaques, des défenses qui finissent sur notre regroupement.
+7. **Avant d'écrire un score sur un accéléré**, compter soi-même les fins d'échange entre le début de l'accéléré et l'ancre (temps mort, fin de set) sur les planches « intervalle entier » : au set 4, l'accéléré commençait un point trop tard (« 19-19 » affiché à 20-19).
+- `public/<dossier>` de Remotion : un dossier PAR projet (`sm3hagc`, pas `sm3hag` déjà pris par un autre match), sinon des extraits d'un autre match sont réutilisés sans bruit.
+- Chapitre GoPro pas encore sur le Drive : extraire depuis le `.LRV` (768x432) en attendant, et le signaler.
