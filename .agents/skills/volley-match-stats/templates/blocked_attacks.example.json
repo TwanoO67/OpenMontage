@@ -1,0 +1,9 @@
+{
+ "_doc": "Attaques SEL contrées par ASVS (ballon retombé chez SEL). Règle : point PERDU par l'attaquant. null = attaquant non identifié avec certitude (compté 'SEL non identifié').",
+ "S1-R11": "7",
+ "S1-R23": null,
+ "S2-R05": null,
+ "S2-R27": null,
+ "S3-R25": "28",
+ "S3-R51": "27"
+}

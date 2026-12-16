@@ -1,0 +1,12 @@
+{
+  "match": "SM3 Sélestat vs ASVS",
+  "date": "2026-10-24",
+  "result": "3-0",
+  "official_set_scores": {"1": "25-14", "2": "25-17", "3": "25-13"},
+  "catalog_check": {
+    "1": "OK (25-14 retrouvé)",
+    "2": "catalogue 27-14 → 2 points SEL en trop / 3 points ASVS manquants (S2-R07 contradictoire, cf. set2_partB)",
+    "3": "catalogue 30-11 (+4 inconnus) → ~5 points SEL en trop dans R1-R27, 2 points ASVS manquants"
+  },
+  "next_match": {"opponent": "La Fraternelle", "date": "2026-11-06", "time": "20:30"}
+}
