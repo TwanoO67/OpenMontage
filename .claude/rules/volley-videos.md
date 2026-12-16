@@ -52,3 +52,18 @@ d'after-movie. Méthode technique : skill `volley-highlights` ; scores et feuill
   des planches à 1 img/s et étiqueter honnêtement confirmé / partiel / audio seul.
 - Monter avec la phrase prononcée en sous-titre bas et la musique baissée (props `caption` /
   `ducks` de `SM3Hype`). Les pics de volume sont inutiles (vent, eau).
+
+## Quoi montrer (retours du joueur, sm3-haguenau-coupe)
+
+- **Set gagné** : nos belles actions, en phase de remontada comme pendant les séries d'avance.
+- **Set perdu** : les passages à faible écart ou ceux où l'on menait. Montrer ce qui explique les
+  points perdus et ce qu'on a tenté pour inverser la tendance. Un set perdu réduit au seul score
+  final ne se comprend pas.
+- **Coaching** : temps morts, changements en cours de set, changement de composition entre les
+  sets. Regarder sur la feuille si la tendance a changé ensuite (service repris tout de suite,
+  remontada) et le raconter : stamp du score qui explique le temps mort, puis effet.
+- Une série au service se raconte en sous-titre bas (`caption` du plan) : durée et évolution du
+  score. Nommer le serveur seulement s'il est vérifié à l'image.
+- Ouverture : pas de plan de joueurs qui attendent ou préparent un service sans qu'on voie la
+  suite. Un point sans attaque de notre part (réception seule) n'est pas une belle action.
+- Deux actions consécutives du même joueur dans un set : en remplacer une par celle d'un autre.

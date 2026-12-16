@@ -22,6 +22,7 @@ Le bundle CA est obligatoire derrière le proxy : `curl --cacert ca.pem`, avec `
 
 ## Règles
 
+- **Numéros de la feuille parfois faux** (sm3-haguenau-coupe : Guigz, n°27, mal inscrit, numéros décalés). Le score point par point reste fiable (cases de service, temps morts), mais pas les serveurs ni les joueurs sur le terrain reconstitués depuis la formation. Ne jamais écrire un nom à l'écran sans l'avoir vérifié à l'image (maillot lisible au premier plan) ou obtenu du joueur.
 - Copier la feuille dans `projects/<id>/artifacts/feuille_de_match.pdf`.
 - Les textes de fin (prochain match, compétition, salle) viennent des calendriers de la saison en cours, **championnat ET coupe**. Ne jamais supposer qu'un seul match suit.
 - Changer `saison=` à chaque nouvelle saison. Si une poule a changé de code, la retrouver depuis `vbspo_home.php?saison=...&codent=PTAL67`.
