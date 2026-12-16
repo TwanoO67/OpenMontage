@@ -162,9 +162,14 @@ calé, action ambiguë au filet. Pas de « coche les actions que tu veux garder 
 
 Chaîne d'analyse, sans le joueur :
 1. **Point par point officiel** depuis la feuille de match FFVB (règle `.claude/rules/volley-sm3-ffvb.md`) :
-   recopier les cases des tours au service dans `service_boxes.json`, puis
+   recopier dans `service_boxes.json` les cases des tours au service, **notre formation de
+   départ** (postes I à VI) et nos remplacements (poste, entrant, score), puis
    `python -I scripts/review/fdme_seq.py service_boxes.json artifacts/points/sequence_fdme.json`.
-   Le score final imprimé de chaque set doit être celui de la feuille.
+   Le score final imprimé de chaque set doit être celui de la feuille. Le PDF se lit avec
+   l'outil Read : la grille des postes y est lisible.
+   La formation donne **le serveur de chaque point et les 6 joueurs sur le terrain**, sans
+   regarder la vidéo. Un point gagné sur notre service sans échange est un ace de ce serveur ;
+   plusieurs points d'affilée sur le même tour sont tous servis par lui.
 2. **Services détectés** : `rally_detect.py` (section 0 bis) sur le plan large.
 3. **Calage** : `python -I scripts/review/align.py align.json artifacts/points/aligned.json`
    (offset par set vers une timeline commune, services ajoutés à la main dans `extra`).
@@ -182,8 +187,16 @@ python -I scripts/review/review_page.py items.json projects/<id>/review/   # pui
 ```
 - Une carte par question, avec son extrait (du service au service suivant, 26 s max), lu en
   **x1,5**, un seul lecteur à la fois.
-- Une **question précise** et des **choix en un clic** (`choices`, ex. `["27", "28", "autre"]`)
-  plutôt qu'une note libre. Mettre dans `hint` ce que Claude pense déjà.
+- Une **question précise** et des **choix en un clic** (`choices`) plutôt qu'une note libre.
+  Mettre dans `hint` ce que Claude pense déjà.
+- **Ne jamais demander ce que la feuille dit déjà.** `points_to_review.py` pose par défaut :
+  - notre point sur notre service : « Ace du n°X ? Sinon, qui marque ? » ;
+  - notre point : « Qui marque ? », avec les 6 joueurs sur le terrain et « faute adverse » ;
+  - point adverse : « Qui touche le ballon en dernier ? » (règle du dernier toucher, comme
+    `volley-match-stats` : un ballon touché qui ne repasse pas le filet est perdu par ce joueur).
+- Test sur sm3-ostwald : on a demandé « qui marque » sur 3 points, alors que la feuille
+  donnait le serveur (n°5, deux aces) et le gagnant du 3e (l'adversaire). Avec la formation,
+  2 des 3 questions se réduisent à une confirmation.
 - Le joueur répond, clique « Copier ma sélection » et recolle des lignes
   `set 1 · 12-8 = 27 : note`.
 - La note décrit **le contenu de l'extrait**, pas forcément le point du score affiché : le
