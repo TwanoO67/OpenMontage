@@ -154,6 +154,43 @@ Pièges rencontrés :
 - Mieux vaut 3 actions sûres que 8 douteuses. L'utilisateur, qui connaît le match, repère
   immédiatement une attaque dans le filet.
 
+## 3 bis. Vérification par le joueur : page de revue (en dernier recours)
+
+**Par défaut, Claude analyse lui-même** et ne sollicite le joueur qu'au minimum. Le joueur ne
+vérifie que ce que l'analyse n'a pas pu trancher : identité douteuse, gagnant d'un point non
+calé, action ambiguë au filet. Pas de « coche les actions que tu veux garder » sur tout le match.
+
+Chaîne d'analyse, sans le joueur :
+1. **Point par point officiel** depuis la feuille de match FFVB (règle `.claude/rules/volley-sm3-ffvb.md`) :
+   recopier les cases des tours au service dans `service_boxes.json`, puis
+   `python -I scripts/review/fdme_seq.py service_boxes.json artifacts/points/sequence_fdme.json`.
+   Le score final imprimé de chaque set doit être celui de la feuille.
+2. **Services détectés** : `rally_detect.py` (section 0 bis) sur le plan large.
+3. **Calage** : `python -I scripts/review/align.py align.json artifacts/points/aligned.json`
+   (offset par set vers une timeline commune, services ajoutés à la main dans `extra`).
+   Il gère les services manqués, les fausses alertes et les familles « qui sert » inversées.
+   Synchroniser une 2e caméra avec `scripts/sync_audio.py`.
+4. **Validation image** de chaque action candidate (section 3), par Claude.
+
+Quand une vérification est **indispensable**, la présenter avec la page de revue, jamais en
+liste de timecodes ni en bobine :
+```bash
+# items.json depuis les points calés : "only" = les seuls points à trancher, avec question/choix
+python -I scripts/review/points_to_review.py cfg.json items.json
+# ou écrire items.json à la main (tout extrait vidéo : identité d'un joueur, plan à choisir...)
+python -I scripts/review/review_page.py items.json projects/<id>/review/   # puis: open .../index.html
+```
+- Une carte par question, avec son extrait (du service au service suivant, 26 s max), lu en
+  **x1,5**, un seul lecteur à la fois.
+- Une **question précise** et des **choix en un clic** (`choices`, ex. `["27", "28", "autre"]`)
+  plutôt qu'une note libre. Mettre dans `hint` ce que Claude pense déjà.
+- Le joueur répond, clique « Copier ma sélection » et recolle des lignes
+  `set 1 · 12-8 = 27 : note`.
+- La note décrit **le contenu de l'extrait**, pas forcément le point du score affiché : le
+  calage peut être décalé d'un point. Pour monter, reprendre la fenêtre exacte de l'extrait,
+  puis y localiser l'action décrite.
+- Formats des fichiers d'entrée : docstring en tête de chaque script.
+
 ## 4. Sous-agents (analyse parallèle par set)
 
 > **Économie de tokens.** Applique d'abord la section « 0 bis » : une passe unique remplit les fiches de point, sur Sonnet, avec des tranches d'environ 20 points. Les consignes ci-dessous s'appliquent à cette passe et à la validation des plans retenus, qui tourne sur Opus.
@@ -239,7 +276,7 @@ valide (« très bien jusqu'à 38 s »), et ne remplace que les plans signalés,
 - **Revérifier l'identité de CHAQUE plan,** y compris ceux repris d'une validation antérieure. Une validation de la vidéo collective ne vaut pas pour l'identité du joueur : une balle de set attribuée au 27 était du 28.
 - **Un flop accusé à tort est pire qu'un flop manquant.** Rejette le flop au moindre doute : sur Guigz, 2 flops sur 2 étaient faux.
 - **Format feel good.** Environ 2/3 de positifs et 1/3 de flops. Section « À TRAVAILLER » avec un conseil court (≤ 32 caractères pour tenir sur une ligne). La meilleure action à la fin.
-  Builder : `projects/sm3-asvs/artifacts/build_player.py`, avec les plans validés dans `shots/player_<n>.json` (champ `video_label` pour forcer l'étiquette) et les prénoms dans `players/names.json`.
+  Builder : `scripts/examples/build_player_sm3-asvs.py` (copie du projet sm3-asvs, chemins et données en dur à adapter), avec les plans validés dans `shots/player_<n>.json` (champ `video_label` pour forcer l'étiquette) et les prénoms dans `players/names.json`.
 - **Peu d'actions (≤ 2) :**
   - pas de « LE MEILLEUR POUR LA FIN » ;
   - plans dans l'ordre chronologique et plus longs (5 unités, 7 pour le dernier, avec 2,8 s de contexte avant le geste) ;

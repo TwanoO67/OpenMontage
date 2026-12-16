@@ -17,7 +17,7 @@ Le bundle CA est obligatoire derrière le proxy : `curl --cacert ca.pem`, avec `
 - **Feuille de match électronique** (PDF) : `https://www.ffvbbeach.org/ffvbapp/resu/ffvolley_fdme.php?saison=2026/2027&codent=PTAL67&codmatch=<CODE>`
   - `<CODE>` est le code du match dans le calendrier, par exemple `MHOA033`.
   - La feuille donne la formation de départ, les **tours au service**, les temps morts, les heures de début et de fin de set, et les noms des joueurs.
-  - **Point par point** : rejouer les tours au service, en partant de l'équipe marquée `S` sur la ligne du set, pour savoir qui gagne chaque échange. Script : `projects/sm3-ostwald/artifacts/review/fdme_seq.py`.
+  - **Point par point** : rejouer les tours au service, en partant de l'équipe marquée `S` sur la ligne du set, pour savoir qui gagne chaque échange. Script : `fdme_seq.py` du skill `volley-highlights` (`scripts/review/`).
   - C'est bien plus fiable que la détection à l'image ou au son. Sur sm3-ostwald, les sous-agents n'ont pas su attribuer les points.
 
 ## Règles
@@ -26,22 +26,10 @@ Le bundle CA est obligatoire derrière le proxy : `curl --cacert ca.pem`, avec `
 - Les textes de fin (prochain match, compétition, salle) viennent des calendriers de la saison en cours, **championnat ET coupe**. Ne jamais supposer qu'un seul match suit.
 - Changer `saison=` à chaque nouvelle saison. Si une poule a changé de code, la retrouver depuis `vbspo_home.php?saison=...&codent=PTAL67`.
 
-## Sélection des actions : page de revue des points gagnés
+## Sélection des actions
 
-Le joueur a validé cette technique le 14/12/2026 : à utiliser à la place des bobines de candidats ou des sous-agents.
+- **Claude analyse d'abord lui-même**, avec la feuille de match comme vérité du score : séquence point par point (`fdme_seq.py`), calage sur les services détectés (`align.py`), puis validation image de chaque action.
+- Il sollicite le joueur **le moins possible**, seulement pour ce que l'analyse n'a pas pu trancher.
+- Quand une vérification est indispensable, il la présente avec la **page de revue** : un extrait par question, lu en x1,5, avec choix en un clic et bouton « Copier ma sélection » (`review_page.py`).
 
-1. **Reconstituer les points.** Rejouer la séquence point par point depuis la feuille de match (`fdme_seq.py`).
-2. **Caler sur la vidéo.**
-   - Découper les services avec `rally_detect.py` sur l'iPhone, en plan large.
-   - Aligner la séquence officielle sur ces services par programmation dynamique (`align.py`) : services manqués ou en trop, étiquettes de famille.
-   - Synchroniser la GoPro sur l'iPhone par corrélation des sifflets (`sync2.py`).
-3. **Générer la page locale.**
-   - `points_page.py` produit `projects/<id>/review_points/index.html`.
-   - Elle liste **uniquement nos points gagnés**, rangés par set et **par score**, chacun avec son extrait GoPro (du service au service suivant, lu en x1,5).
-   - Chaque point a une case à cocher et une note, et le bouton « Copier ma sélection » rend le texte à recoller.
-   - L'ouvrir avec `open`.
-4. **Exploiter la réponse.** Le joueur décrit l'action dans la note (« attaque du 28 », « garde le service c'est un ace »).
-   - La note décrit **le contenu de l'extrait**, pas forcément le point du score affiché : le calage peut être décalé d'un point.
-   - Pour monter, reprendre la fenêtre exacte de l'extrait, puis y localiser l'action décrite.
-
-Scripts de référence : `projects/sm3-ostwald/artifacts/review/`.
+Méthode et scripts : skill `volley-highlights`, section « 3 bis » et `scripts/review/`.
