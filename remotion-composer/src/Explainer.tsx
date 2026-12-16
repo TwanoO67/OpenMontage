@@ -200,6 +200,7 @@ interface Cut {
   // Video source trim — seek to this point in the source before playback.
   // Defaults to 0 (play from beginning). Use this instead of in_seconds for source trimming.
   source_in_seconds?: number;
+  fadeOutEnd?: boolean;
   // Comparison props
   leftLabel?: string;
   rightLabel?: string;
@@ -428,6 +429,7 @@ const VideoScene: React.FC<{
   transitionIn?: string;
   transitionOut?: string;
   transitionDuration?: number;
+  fadeOutEnd?: boolean;
   sceneDurationSeconds: number;
   backgroundColor?: string;
 }> = ({
@@ -436,6 +438,7 @@ const VideoScene: React.FC<{
   transitionIn,
   transitionOut,
   transitionDuration,
+  fadeOutEnd = false,
   sceneDurationSeconds,
   backgroundColor = "#0F172A",
 }) => {
@@ -456,7 +459,11 @@ const VideoScene: React.FC<{
         extrapolateRight: "clamp",
       });
   const fadeOutStart = Math.max(0, durationInFrames - transitionFrames);
-  const fadeOut = hardOut
+  // Fade out only when asked for (fadeOutEnd or an explicit soft
+  // transition_out). Fading every clip by default reads as a dip on a single
+  // long clip but as a flicker on a jump-cut edit — once per cut.
+  const softOut = fadeOutEnd || (!!transitionOut && !hardOut);
+  const fadeOut = !softOut
     ? 1
     : interpolate(frame, [fadeOutStart, durationInFrames], [1, 0], {
         extrapolateLeft: "clamp",
@@ -793,6 +800,7 @@ const SceneRenderer: React.FC<{ cut: Cut; theme: ThemeConfig; captionSafeBottom?
         transitionDuration={cut.transition_duration}
         sceneDurationSeconds={cut.out_seconds - cut.in_seconds}
         backgroundColor={cut.backgroundColor}
+        fadeOutEnd={cut.fadeOutEnd ?? false}
       />,
     );
   }

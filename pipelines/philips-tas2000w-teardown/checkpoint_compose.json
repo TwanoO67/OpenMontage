@@ -1,0 +1,121 @@
+{
+  "version": "1.0",
+  "project_id": "philips-tas2000w-teardown",
+  "pipeline_type": "hybrid",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-09-16T14:28:10.915068+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "projects/philips-tas2000w-teardown/renders/final.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1920x1080",
+          "fps": 30,
+          "duration_seconds": 478.9,
+          "file_size_bytes": 860449624,
+          "platform_target": "youtube"
+        }
+      ],
+      "render_grammar": "explainer-teacher",
+      "warnings": [
+        "Rendu produit en 6 tranches (--frames) concat\u00e9n\u00e9es en copie de flux, puis piste audio ma\u00eetresse mux\u00e9e en une passe. Motif : la machine tournait avec 17 Go de swap sur 18 occup\u00e9s (VM Virtualization.framework active) et trois rendus en une passe ont \u00e9t\u00e9 tu\u00e9s par manque de m\u00e9moire. Moteur, composition et props strictement identiques \u2014 aucun changement de runtime.",
+        "Le cache de frames <OffthreadVideo> de Remotion a d\u00fb \u00eatre plafonn\u00e9 \u00e0 256 Mo : son d\u00e9faut est la moiti\u00e9 de la m\u00e9moire syst\u00e8me, ce qui provoquait l'OOM sans message d'erreur ni fichier de sortie.",
+        "D\u00e9bit vid\u00e9o \u00e9lev\u00e9 (~12,4 Mbit/s, 743 Mo pour 7 min 58) \u2014 r\u00e9glage par d\u00e9faut de Remotion. Suffisant comme master d'upload ; r\u00e9encoder si un fichier plus l\u00e9ger est n\u00e9cessaire.",
+        "Le tournage ne contient pas de plan final (pi\u00e8ces \u00e9tal\u00e9es) : la fin est r\u00e9solue par un carton de conclusion."
+      ],
+      "verification_notes": [
+        "ffprobe : 14 367 frames \u00e0 30 fps = 478,900 s ; la piste audio mesure exactement 477,900 s + 1 s de padding de fin. Aucune d\u00e9rive.",
+        "Chaque tranche rendue fait exactement 2 400 frames (2 367 pour la derni\u00e8re) ; le concat en rend 14 367, soit la somme exacte.",
+        "Synchronisation A/V v\u00e9rifi\u00e9e sur les 14 cartons : mean_volume entre -90,3 et -91,0 dB sur chacun (silence), et parole mesur\u00e9e sur les plans adjacents. Les cartons tombent au centi\u00e8me sur les silences construits dans la piste audio.",
+        "12 frames \u00e9chantillonn\u00e9es sur toute la dur\u00e9e : aucune frame noire, aucun asset manquant, cartons lisibles, footage recadr\u00e9 exploitable.",
+        "Dur\u00e9es des plans d\u00e9riv\u00e9es des frame counts r\u00e9els (nb_frames/30) et non des spans planifi\u00e9s \u2014 la piste audio est construite sur les m\u00eames valeurs."
+      ],
+      "metadata": {
+        "variant_outputs": [
+          "hero cut 16:9 1920x1080 30 fps"
+        ],
+        "balance_checks": "Footage source 403,8 s contre 28,2 s de cartons (94/6). Aucun overlay superpos\u00e9 au footage.",
+        "subtitle_checks": "Fichier .srt s\u00e9par\u00e9, non br\u00fbl\u00e9 (choix utilisateur) \u2014 160 sous-titres",
+        "audio_notes": "Son direct d'origine uniquement, aucune musique. Niveau parole entre -29 et -34 dB de moyenne selon les plans (audio GoPro d'origine, non normalis\u00e9).",
+        "render_method": "npx remotion render via video_compose, 6 appels avec frame_range, --concurrency 2, cache OffthreadVideo 256 Mo",
+        "source_compression": "1896,7 s -> 478,9 s (ratio 3,96)"
+      }
+    },
+    "final_review": {
+      "version": "1.0",
+      "output_path": "projects/philips-tas2000w-teardown/renders/final.mp4",
+      "status": "pass",
+      "checks": {
+        "technical_probe": {
+          "valid_container": true,
+          "duration_seconds": 478.9,
+          "resolution": "1920x1080",
+          "fps": 30,
+          "has_audio": true,
+          "codec": "h264",
+          "file_size_bytes": 860449624,
+          "issues": []
+        },
+        "visual_spotcheck": {
+          "frames_sampled": 12,
+          "frame_paths": [
+            "scratchpad/final_qa.jpg (planche de 12 frames : 1,5s / 25s / 49,6s / 60s / 107s / 150s / 235s / 300s / 354s / 400s / 430s / 474s)"
+          ],
+          "black_frames_detected": false,
+          "broken_overlays": false,
+          "missing_assets": false,
+          "unreadable_text": false,
+          "issues": [
+            "Le th\u00e8me clean-professional initialement retenu a \u00e9t\u00e9 abandonn\u00e9 apr\u00e8s contr\u00f4le : cartons blancs pleine page provoquant un effet stroboscopique entre les plans, et HeroTitle illisible (texte cyan/blanc cod\u00e9 en dur pour fond sombre). Corrig\u00e9 en passant \u00e0 flat-motion-graphics avant le rendu final."
+          ]
+        },
+        "audio_spotcheck": {
+          "narration_present": true,
+          "music_present": false,
+          "unexpected_silence": false,
+          "clipping_detected": false,
+          "mix_intelligible": true,
+          "issues": [
+            "Audio GoPro d'origine : r\u00e9verb\u00e9ration de pi\u00e8ce et bruits d'outils par moments. Non normalis\u00e9, conform\u00e9ment au choix 'son direct seul'."
+          ]
+        },
+        "promise_preservation": {
+          "delivery_promise_honored": true,
+          "renderer_family_used": "explainer-teacher",
+          "render_runtime_used": "remotion",
+          "runtime_swap_detected": false,
+          "runtime_swap_check": "ok \u2014 proposal_packet.production_plan.render_runtime = 'remotion', edit_decisions.render_runtime = 'remotion', rendu effectivement ex\u00e9cut\u00e9 par Remotion (composition Explainer). Le d\u00e9coupage en tranches ne change ni le moteur ni la composition."
+        },
+        "subtitle_check": {
+          "subtitles_expected": true,
+          "subtitles_present": true,
+          "coverage_ratio": 1.0,
+          "timing_drift_detected": false,
+          "issues": []
+        }
+      },
+      "issues_found": [
+        "Trois rendus en une passe tu\u00e9s par manque de m\u00e9moire avant de trouver la cause (cache OffthreadVideo \u00e0 la moiti\u00e9 de la RAM). R\u00e9solu par plafonnement + rendu par tranches.",
+        "Quatre d\u00e9fauts du chemin de rendu corrig\u00e9s dans le d\u00e9p\u00f4t (2 dans resolveAsset, 2 param\u00e8tres manquants dans video_compose)."
+      ],
+      "recommended_action": "present_to_user",
+      "metadata": {
+        "subtitle_note": "Les sous-titres sont issus d'une re-transcription whisper large-v3 de la piste audio FINALE : les timecodes sont nativement sur la timeline livr\u00e9e, sans remappage.",
+        "known_limitation": "Pas de plan final des pi\u00e8ces \u00e9tal\u00e9es dans le tournage \u2014 la fin repose sur un carton de conclusion."
+      }
+    }
+  },
+  "style_playbook": "flat-motion-graphics",
+  "cost_snapshot": {
+    "spent_usd": 0.0,
+    "currency": "USD"
+  }
+}

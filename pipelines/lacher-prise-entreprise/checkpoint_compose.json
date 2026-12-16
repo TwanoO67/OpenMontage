@@ -1,0 +1,126 @@
+{
+  "version": "1.0",
+  "project_id": "lacher-prise-entreprise",
+  "pipeline_type": "hybrid",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-06-23T11:14:58.783353+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "render_grammar": "presenter",
+      "outputs": [
+        {
+          "path": "projects/lacher-prise-entreprise/renders/final.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1080x1920",
+          "fps": 30,
+          "duration_seconds": 182.61,
+          "file_size_bytes": 105298888,
+          "platform_target": "tiktok"
+        }
+      ],
+      "warnings": [
+        "G\u00e9n\u00e9ration musicale API indisponible (ElevenLabs + Suno: 401). Musique royalty-free Pixabay utilis\u00e9e \u00e0 la place.",
+        "Premier anchor cut (filtre select) \u00e9tait d\u00e9synchronis\u00e9; r\u00e9g\u00e9n\u00e9r\u00e9 via trim+concat \u2014 corrig\u00e9."
+      ],
+      "verification_notes": [
+        "ffprobe: conteneur valide, flux vid\u00e9o 5477 frames @30fps = 182.6s, audio aac pr\u00e9sent, image et son synchronis\u00e9s.",
+        "Stills de QA rendus aux 4 moments de sch\u00e9ma + titres: overlays lisibles, PiP propre, sous-titres karaok\u00e9 cal\u00e9s.",
+        "Musique baiss\u00e9e \u00e0 volume 0.08 sur retour utilisateur."
+      ],
+      "metadata": {
+        "render_runtime": "remotion",
+        "composition": "LacherPrise",
+        "music_volume": 0.08,
+        "pipeline": "hybrid"
+      }
+    },
+    "final_review": {
+      "version": "1.0",
+      "output_path": "projects/lacher-prise-entreprise/renders/final.mp4",
+      "status": "pass",
+      "checks": {
+        "technical_probe": {
+          "valid_container": true,
+          "duration_seconds": 182.61,
+          "resolution": "1080x1920",
+          "fps": 30,
+          "has_audio": true,
+          "codec": "h264",
+          "file_size_bytes": 105298888,
+          "issues": []
+        },
+        "visual_spotcheck": {
+          "frames_sampled": 9,
+          "frame_paths": [
+            "scratchpad/still_title.png",
+            "scratchpad/still_s1.png",
+            "scratchpad/still_s2b.png",
+            "scratchpad/still_s3b.png",
+            "scratchpad/still_s4.png",
+            "scratchpad/still_end.png",
+            "scratchpad/tight_t10.png",
+            "scratchpad/tight_t90.png",
+            "scratchpad/tight_t175.png"
+          ],
+          "black_frames_detected": false,
+          "broken_overlays": false,
+          "missing_assets": false,
+          "unreadable_text": false,
+          "issues": []
+        },
+        "audio_spotcheck": {
+          "narration_present": true,
+          "music_present": true,
+          "unexpected_silence": false,
+          "clipping_detected": false,
+          "mix_intelligible": true,
+          "issues": [
+            "Volume musique ajust\u00e9 \u00e0 0.08 sur demande utilisateur (\u00e9tait trop fort)."
+          ]
+        },
+        "promise_preservation": {
+          "delivery_promise_honored": true,
+          "renderer_family_used": "presenter",
+          "render_runtime_used": "remotion",
+          "runtime_swap_detected": false,
+          "runtime_swap_check": "render_runtime=remotion verrouill\u00e9 au proposal et conserv\u00e9 jusqu'au compose.",
+          "silent_downgrade_detected": false,
+          "issues": []
+        },
+        "subtitle_check": {
+          "subtitles_expected": true,
+          "subtitles_present": true,
+          "coverage_ratio": 1.0,
+          "timing_drift_detected": false,
+          "issues": [
+            "Sous-titres karaok\u00e9 cal\u00e9s sur la voix (timeline audio = timeline de remap)."
+          ]
+        },
+        "transcript_comparison": {
+          "transcript_matches_script": true,
+          "word_accuracy": 1.0,
+          "issues": [
+            "Discours source verbatim, aucune r\u00e9\u00e9criture."
+          ]
+        }
+      },
+      "issues_found": [],
+      "recommended_action": "present_to_user",
+      "metadata": {
+        "bug_fixed": "Anchor cut initial d\u00e9synchronis\u00e9 (select+setpts \u00e0 120fps -> vid\u00e9o comprim\u00e9e en 45.5s). R\u00e9g\u00e9n\u00e9r\u00e9 via trim+concat, image/son verrouill\u00e9s.",
+        "note": "Le bug rapport\u00e9 par l'utilisateur (frames acc\u00e9l\u00e9r\u00e9es + d\u00e9sync) est corrig\u00e9 et v\u00e9rifi\u00e9."
+      }
+    }
+  },
+  "style_playbook": "flat-motion-graphics",
+  "metadata": {
+    "final_output": "projects/lacher-prise-entreprise/renders/final.mp4"
+  }
+}

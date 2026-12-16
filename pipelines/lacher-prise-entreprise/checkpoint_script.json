@@ -1,0 +1,142 @@
+{
+  "version": "1.0",
+  "project_id": "lacher-prise-entreprise",
+  "pipeline_type": "hybrid",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-06-23T09:46:32.766637+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "Le l\u00e2cher-prise en entreprise",
+      "total_duration_seconds": 182.15,
+      "sections": [
+        {
+          "id": "sec1",
+          "label": "Hook \u2014 C'est quoi le l\u00e2cher-prise ?",
+          "text": "Bonjour \u00e0 tous, nous voil\u00e0 ensemble pour avoir trois minutes autour du l\u00e2cher prise dans le milieu de l'entreprise. Vaste notion, on en entend beaucoup parler ces derniers temps, surtout quand on parle de stress au travail, de manque de moyens, de manque de temps. Qu'est ce que le l\u00e2cher prise en quelques mots ?",
+          "start_seconds": 0.0,
+          "end_seconds": 14.6,
+          "speaker_directions": "Voix source de Lucas conserv\u00e9e (verbatim). Aucune r\u00e9\u00e9criture."
+        },
+        {
+          "id": "sec2",
+          "label": "Charge r\u00e9elle vs charge mentale",
+          "text": "Comprenez bien que quand vous avez des deadline \u00e0 atteindre, des r\u00e9sultats \u00e0 montrer et que vous avez beaucoup beaucoup de choses \u00e0 faire dans un temps souvent limit\u00e9, vous allez avoir une grande charge r\u00e9elle de travail mais aussi une grande charge mentale. Le l\u00e2cher prise c'est pour essayer d'agir sur cette deuxi\u00e8me composante, la charge mentale. Mais qu'est ce que \u00e7a veut dire",
+          "start_seconds": 14.6,
+          "end_seconds": 32.5,
+          "speaker_directions": "Voix source de Lucas conserv\u00e9e (verbatim). Aucune r\u00e9\u00e9criture."
+        },
+        {
+          "id": "sec3",
+          "label": "Exemple concret : r\u00e9diger un rapport",
+          "text": "concr\u00e8tement ? Comprenez bien que quand vous avez un rapport \u00e0 r\u00e9diger par exemple, vous allez devoir passer du temps \u00e0 le r\u00e9diger mais vous allez aussi r\u00e9fl\u00e9chir pour le r\u00e9diger. Cette r\u00e9flexion prend \u00e9galement un peu de temps. Maintenant, quand on r\u00e9fl\u00e9chit \u00e0 comment r\u00e9diger son rapport, on peut \u00eatre envahis d'autres id\u00e9es et c'est \u00e7a un petit peu la cl\u00e9 l\u00e0-dedans. Quelles vont",
+          "start_seconds": 32.5,
+          "end_seconds": 51.52,
+          "speaker_directions": "Voix source de Lucas conserv\u00e9e (verbatim). Aucune r\u00e9\u00e9criture."
+        },
+        {
+          "id": "sec4",
+          "label": "Pens\u00e9es automatiques & cercle vicieux",
+          "text": "\u00eatre les id\u00e9es qui viennent en m\u00eame temps dans votre t\u00eate quand vous r\u00e9fl\u00e9chissez \u00e0 la r\u00e9daction de votre rapport ? Parfois vous avez des id\u00e9es des pens\u00e9es automatiques qui viennent du type c'est compliqu\u00e9 ou j'esp\u00e8re que j'y arriverai \u00e0 le finir \u00e0 temps ou franchement \u00e7a sert \u00e0 rien ce rapport je vois pas pourquoi on passe autant de temps pour \u00e7a. Ces id\u00e9es automatiques vont venir avoir un impact. Elles vont avoir un impact un petit peu en termes de temps, vous allez passer du temps \u00e0 les avoir mais surtout aussi en termes d'\u00e9motion. Penser que r\u00e9diger ce rapport ne sert \u00e0 rien peut g\u00e9n\u00e9rer de la frustration par exemple. Cette frustration elle se ressentit qui est biologique, va \u00e9galement avoir des r\u00e9percussions. Vous aurez moins de motivation peut-\u00eatre, moins envie de r\u00e9soudre les probl\u00e8mes, vous allez peut-\u00eatre vous contenter de choses minimes peut-\u00eatre qu'il y aura des retours n\u00e9gatifs sur votre rapport ce sera encore plus une preuve que \u00e7a servait \u00e0 rien de le faire et de perdre du temps. A l'inverse vous pouvez avoir des pens\u00e9es du type je n'y arriverai jamais c'est capital mais je pense que je n'ai pas le temps de le faire, \u00e7a va g\u00e9n\u00e9rer du stress. Quand vous remarquez que vous avez ces id\u00e9es vous pouvez",
+          "start_seconds": 51.52,
+          "end_seconds": 103.93,
+          "speaker_directions": "Voix source de Lucas conserv\u00e9e (verbatim). Aucune r\u00e9\u00e9criture."
+        },
+        {
+          "id": "sec5",
+          "label": "La cl\u00e9 : conscience & choix (le filtre)",
+          "text": "tr\u00e8s bien d\u00e9cider de ne pas les \u00e9couter, de les mettre de c\u00f4t\u00e9 sauf que ne pas \u00e9couter une pens\u00e9e malgr\u00e9 tout c'est peut-\u00eatre aussi la laisser op\u00e9rer dans l'ombre. Le l\u00e2cher prise nous dit alors prenons conscience de ce que nous pensons et choisissons si nous d\u00e9cidons d'en faire quelque chose ou non. C'est comme si on mettait un filtre qui allait nous dire que cette id\u00e9e est int\u00e9ressante celle l\u00e0 non un petit peu comme un agent d'Edouane qui pourrait v\u00e9rifier certains crit\u00e8res avant de nous laisser rentrer dans un pays ou non. Vous devenez un petit peu la barri\u00e8re qui va vous prot\u00e9ger dans",
+          "start_seconds": 103.93,
+          "end_seconds": 134.15,
+          "speaker_directions": "Voix source de Lucas conserv\u00e9e (verbatim). Aucune r\u00e9\u00e9criture."
+        },
+        {
+          "id": "sec6",
+          "label": "La m\u00e9thode : 3 questions + pens\u00e9e alternative",
+          "text": "tout ce que vous allez faire au quotidien par exemple cette id\u00e9e de est ce que je vais y arriver qui g\u00e9n\u00e8re du stress qui du coup va avoir des r\u00e9percussions sur votre concentration sur votre implication sur votre motivation cette id\u00e9e va peut-\u00eatre \u00eatre non n\u00e9cessaire est ce que cette id\u00e9e vous permet d'atteindre votre objectif est ce que cette id\u00e9e vous est utile pas forc\u00e9ment et c'est l\u00e0 que \u00e7a devient int\u00e9ressant si vous arrivez \u00e0 trouver une autre id\u00e9e une alternative qui serait plus utile centrer sur vos valeurs et qui permettrait justement de laisser passer la premi\u00e8re pour vous accrocher \u00e0 la deuxi\u00e8me par exemple je ne sais pas si je vais y arriver dans les temps mais ce qui compte pour moi c'est donner le meilleur de moi-m\u00eame vous avez l\u00e0 la m\u00e9thode qui est en train de se profiler et qui vous permet alors de vous accrocher de toutes vos forces \u00e0 cette pens\u00e9e alternative qui permet toujours et encore de l\u00e2cher la premi\u00e8re id\u00e9e qui vous bloque j'esp\u00e8re que c'\u00e9tait",
+          "start_seconds": 134.15,
+          "end_seconds": 176.92,
+          "speaker_directions": "Voix source de Lucas conserv\u00e9e (verbatim). Aucune r\u00e9\u00e9criture."
+        },
+        {
+          "id": "sec7",
+          "label": "Outro \u2014 entra\u00eene-toi",
+          "text": "clair n'h\u00e9sitez pas \u00e0 vous entra\u00eener et vous allez voir \u00e7a devient automatique et \u00e7a peut sauver des vies",
+          "start_seconds": 176.92,
+          "end_seconds": 182.15,
+          "speaker_directions": "Voix source de Lucas conserv\u00e9e (verbatim). Aucune r\u00e9\u00e9criture."
+        }
+      ],
+      "metadata": {
+        "anchor_medium": "talking_head",
+        "timeline": "new (post jump-cut). Tous les timings sont sur la timeline condens\u00e9e ~182s.",
+        "anchor_sections": [
+          "sec1",
+          "sec2",
+          "sec3",
+          "sec4",
+          "sec5",
+          "sec6",
+          "sec7"
+        ],
+        "support_sections": [],
+        "narration_sections": [],
+        "required_support_assets": [
+          {
+            "type": "karaoke_subtitles",
+            "scope": "toute la vid\u00e9o",
+            "note": "sous-titres mot-\u00e0-mot burn-in, FR"
+          },
+          {
+            "type": "title_card",
+            "at": "sec1 0-3s",
+            "text": "LE L\u00c2CHER-PRISE en entreprise"
+          },
+          {
+            "type": "diagram",
+            "id": "S1",
+            "section": "sec2",
+            "concept": "Charge r\u00e9elle vs charge mentale"
+          },
+          {
+            "type": "diagram",
+            "id": "S2",
+            "section": "sec4",
+            "concept": "Le cercle vicieux des pens\u00e9es automatiques"
+          },
+          {
+            "type": "diagram",
+            "id": "S3",
+            "section": "sec5",
+            "concept": "Le filtre / agent de douane"
+          },
+          {
+            "type": "diagram",
+            "id": "S4",
+            "section": "sec6",
+            "concept": "La m\u00e9thode en 3 questions + pens\u00e9e alternative"
+          },
+          {
+            "type": "title_card",
+            "at": "sec7",
+            "text": "Entra\u00eene-toi \u2192 \u00e7a devient automatique"
+          },
+          {
+            "type": "music",
+            "scope": "bed",
+            "note": "nappe instrumentale douce, mix bas"
+          }
+        ],
+        "note": "Toutes les couches de support clarifient (charge invisible, boucle causale, logique de filtre, \u00e9tapes) \u2014 elles n'ajoutent pas de contenu non dit."
+      }
+    }
+  },
+  "style_playbook": "flat-motion-graphics",
+  "metadata": {
+    "note": "Discours source verbatim; jump-cut remap d\u00e9terministe; timeline ~182s."
+  }
+}

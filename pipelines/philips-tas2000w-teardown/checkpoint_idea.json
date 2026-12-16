@@ -1,0 +1,589 @@
+{
+  "version": "1.0",
+  "project_id": "philips-tas2000w-teardown",
+  "pipeline_type": "hybrid",
+  "stage": "idea",
+  "status": "completed",
+  "timestamp": "2026-09-16T08:01:09.485340+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "brief": {
+      "version": "1.0",
+      "title": "Philips TAS2000W \u2014 d\u00e9montage complet",
+      "hook": "Une enceinte Bluetooth rep\u00each\u00e9e dans une rivi\u00e8re, aucun plan de d\u00e9montage sur le net : voil\u00e0 les 12 \u00e9tapes pour l'ouvrir.",
+      "key_points": [
+        "L'enceinte a \u00e9t\u00e9 trouv\u00e9e dans une rivi\u00e8re et fonctionne en mode fant\u00f4me : l'objectif est de l'ouvrir pour la s\u00e9cher et la r\u00e9parer",
+        "Aucun plan de d\u00e9montage n'existe en ligne pour ce mod\u00e8le \u2014 cette vid\u00e9o comble ce vide",
+        "Le d\u00e9montage se fait en 12 \u00e9tapes, du premier d\u00e9clipsage de la coque jusqu'\u00e0 la mise \u00e0 nu de la carte \u00e9lectronique",
+        "Conseils concrets : par quel c\u00f4t\u00e9 attaquer, o\u00f9 se trouvent les 8 clips par c\u00f4t\u00e9, quelles vis, quelle nappe",
+        "Le radiateur passif est coll\u00e9 dans son joint et casse : c'est le pi\u00e8ge principal du d\u00e9montage",
+        "La housse tissu se s\u00e9pare du corps plastique et donne acc\u00e8s \u00e0 des vis invisibles autrement",
+        "Le haut-parleur est un 4 \u03a9 / 10 W, facile \u00e0 retrouver en pi\u00e8ce d\u00e9tach\u00e9e",
+        "Verdict : tout est coll\u00e9 au silicone au nom de l'\u00e9tanch\u00e9it\u00e9, l'\u00e9tanch\u00e9it\u00e9 a quand m\u00eame l\u00e2ch\u00e9, et l'appareil en devient irr\u00e9parable"
+      ],
+      "core_message": "Un d\u00e9montage honn\u00eate d'une enceinte Bluetooth con\u00e7ue pour ne pas \u00eatre d\u00e9mont\u00e9e \u2014 utile \u00e0 qui veut r\u00e9parer la sienne, et r\u00e9v\u00e9lateur de ce que l'\u00e9tanch\u00e9it\u00e9 par collage co\u00fbte en r\u00e9parabilit\u00e9.",
+      "cta": "Si vous d\u00e9montez la v\u00f4tre, attaquez par le c\u00f4t\u00e9 des clips et ne forcez pas sur le radiateur passif.",
+      "tone": "instructif, honn\u00eate, d\u00e9contract\u00e9 \u2014 l'auteur assume ses t\u00e2tonnements et ses erreurs",
+      "style": "flat-motion-graphics",
+      "target_audience": "Bricoleurs, r\u00e9parateurs amateurs, communaut\u00e9 repair/anti-obsolescence, propri\u00e9taires d'une Philips TAS2000W en panne",
+      "target_platform": "youtube",
+      "target_duration_seconds": 478,
+      "reference_material": [
+        "projects/philips-tas2000w-teardown/artifacts/source_media_review.json",
+        "projects/philips-tas2000w-teardown/analysis/transcript/global.json"
+      ],
+      "selected_angle": "Guide de d\u00e9montage \u00e9tape par \u00e9tape, narration d'origine conserv\u00e9e, resserr\u00e9e par jump-cuts",
+      "metadata": {
+        "anchor_medium": "broll_footage",
+        "source_inventory": [
+          "sources/GX010030.MP4 (711.7 s)",
+          "sources/GX020030.MP4 (711.7 s)",
+          "sources/GX030030.MP4 (473.3 s)"
+        ],
+        "support_layers": [
+          "cartons de chapitre plein \u00e9cran (12) \u2014 seul moyen de marquer les \u00e9tapes, il n'existe aucun plan de coupe",
+          "carton de titre d'ouverture",
+          "carton de conclusion \u2014 le tournage n'a pas de plan final",
+          "recadrage num\u00e9rique par plan (4 cadrages : wide, high, deskC, deskL, deskR) \u2014 le plan large d'origine rend les d\u00e9tails illisibles",
+          "fichier .srt s\u00e9par\u00e9 (non br\u00fbl\u00e9)"
+        ],
+        "deliverable_mix": [
+          "hero cut 16:9 1080p30"
+        ],
+        "missing_capabilities": [],
+        "fallback_policy": "Aucun asset g\u00e9n\u00e9r\u00e9 n'est requis. Tout est produit localement (ffmpeg + Remotion). Aucun fallback n\u00e9cessaire.",
+        "source_to_support_ratio": "94/6 \u2014 403,8 s de footage source contre 28,2 s de cartons",
+        "user_decisions": {
+          "format": "Guide ~7 min, narration conserv\u00e9e",
+          "render_runtime": "remotion",
+          "subtitles": "fichier .srt s\u00e9par\u00e9, non br\u00fbl\u00e9",
+          "music": "aucune \u2014 son direct seul"
+        }
+      }
+    },
+    "proposal_packet": {
+      "version": "1.0",
+      "concept_options": [
+        {
+          "id": "c1",
+          "title": "Guide de d\u00e9montage en 12 \u00e9tapes, narration conserv\u00e9e",
+          "hook": "Une enceinte rep\u00each\u00e9e dans une rivi\u00e8re, aucun plan sur le net : voil\u00e0 comment l'ouvrir.",
+          "narrative_structure": "tutorial",
+          "visual_approach": "Footage source plein cadre, recadrage num\u00e9rique choisi plan par plan, cartons d'\u00e9tape plein \u00e9cran entre les blocs.",
+          "suggested_playbook": "clean-professional",
+          "target_audience": "Bricoleurs et propri\u00e9taires d'une TAS2000W en panne",
+          "target_duration_seconds": 478,
+          "why_this_works": "Garde les conseils concrets (par quel c\u00f4t\u00e9 attaquer, o\u00f9 sont les clips) qui font toute la valeur du contenu, tout en supprimant les 5 min de blocage sans progr\u00e8s."
+        },
+        {
+          "id": "c2",
+          "title": "Condens\u00e9 nerveux, une phrase par \u00e9tape",
+          "hook": "12 \u00e9tapes, 4 minutes, z\u00e9ro temps mort.",
+          "narrative_structure": "tutorial",
+          "visual_approach": "M\u00eame structure, plans r\u00e9duits \u00e0 la phrase-cl\u00e9 de chaque \u00e9tape.",
+          "suggested_playbook": "flat-motion-graphics",
+          "target_duration_seconds": 240,
+          "why_this_works": "Rythme soutenu, mais perd les conseils pratiques."
+        },
+        {
+          "id": "c3",
+          "title": "Montage muet, cartons et musique",
+          "hook": "Le d\u00e9montage int\u00e9gral, sans un mot.",
+          "narrative_structure": "journey",
+          "visual_approach": "Aucune narration, cartons de texte, images acc\u00e9l\u00e9r\u00e9es sur les passages r\u00e9p\u00e9titifs.",
+          "suggested_playbook": "flat-motion-graphics",
+          "target_duration_seconds": 150,
+          "why_this_works": "Tr\u00e8s regardable, mais supprime toute l'expertise verbalis\u00e9e."
+        },
+        {
+          "id": "c4",
+          "title": "Version longue, coupe des silences seulement",
+          "hook": "Le d\u00e9montage complet, t\u00e2tonnements compris.",
+          "narrative_structure": "journey",
+          "visual_approach": "Footage quasi int\u00e9gral, silences resserr\u00e9s, cartons de chapitre.",
+          "suggested_playbook": "clean-professional",
+          "target_duration_seconds": 720,
+          "why_this_works": "Le plus fid\u00e8le au tournage, mais conserve les 5 min de blocage."
+        }
+      ],
+      "selected_concept": {
+        "concept_id": "c1",
+        "rationale": "Choix explicite de l'utilisateur parmi les 4 options pr\u00e9sent\u00e9es. R\u00e9pond \u00e0 la demande : voir chaque \u00e9tape, sans forc\u00e9ment voir comment chacune est r\u00e9alis\u00e9e.",
+        "modifications": [
+          "Sous-titres livr\u00e9s en .srt s\u00e9par\u00e9 plut\u00f4t que br\u00fbl\u00e9s",
+          "Aucune musique de fond \u2014 son direct seul"
+        ]
+      },
+      "production_plan": {
+        "pipeline": "hybrid",
+        "playbook": "flat-motion-graphics",
+        "render_runtime": "remotion",
+        "stages": [
+          {
+            "stage": "source_review",
+            "approach": "Sonder les 3 rushes, \u00e9chantillonner 96 frames, transcrire l'audio en local.",
+            "tools": [
+              {
+                "tool_name": "ffprobe",
+                "role": "M\u00e9tadonn\u00e9es techniques des rushes",
+                "provider": "ffmpeg",
+                "available": true,
+                "estimated_cost_usd": 0.0
+              },
+              {
+                "tool_name": "frame_sampler",
+                "role": "\u00c9chantillonnage visuel pour cartographier les \u00e9tapes",
+                "provider": "ffmpeg",
+                "available": true,
+                "estimated_cost_usd": 0.0
+              },
+              {
+                "tool_name": "transcriber",
+                "role": "Transcription FR locale (faster-whisper small)",
+                "provider": "whisperx",
+                "available": true,
+                "estimated_cost_usd": 0.0
+              }
+            ]
+          },
+          {
+            "stage": "edit",
+            "approach": "S\u00e9lectionner 29 plans, assigner un cadrage \u00e0 chacun, encoder par trim+concat.",
+            "tools": [
+              {
+                "tool_name": "ffmpeg",
+                "role": "Extraction, recadrage et encodage des plans + piste audio",
+                "provider": "ffmpeg",
+                "available": true,
+                "estimated_cost_usd": 0.0
+              }
+            ]
+          },
+          {
+            "stage": "compose",
+            "approach": "Composer footage + cartons en une passe Remotion.",
+            "tools": [
+              {
+                "tool_name": "video_compose",
+                "role": "Rendu Remotion (composition Explainer)",
+                "provider": "ffmpeg",
+                "available": true,
+                "estimated_cost_usd": 0.0,
+                "why_this_provider": "Seul runtime retenu par l'utilisateur ; compose footage et cartons React dans une seule passe."
+              }
+            ]
+          }
+        ],
+        "decision_log_ref": "/Users/antoine.weber/GIT/OpenMontage/pipelines/philips-tas2000w-teardown/decision_log.json"
+      },
+      "cost_estimate": {
+        "total_estimated_usd": 0.0,
+        "line_items": [
+          {
+            "tool": "transcriber",
+            "operation": "Transcription locale de 31 min d'audio FR",
+            "quantity": 3,
+            "estimated_usd": 0.0,
+            "notes": "faster-whisper small, CPU local"
+          },
+          {
+            "tool": "ffmpeg",
+            "operation": "Encodage de 29 plans + piste audio",
+            "quantity": 30,
+            "estimated_usd": 0.0,
+            "notes": "libx264 local"
+          },
+          {
+            "tool": "video_compose",
+            "operation": "Rendu Remotion 1080p30 de 7 min 58",
+            "quantity": 1,
+            "estimated_usd": 0.0,
+            "notes": "Node local"
+          }
+        ],
+        "budget_verdict": "within_budget",
+        "savings_options": [
+          "Sans objet \u2014 la production est enti\u00e8rement locale et gratuite."
+        ]
+      },
+      "approval": {
+        "status": "approved",
+        "user_notes": "Format (guide ~7 min), runtime (Remotion), sous-titres (.srt s\u00e9par\u00e9) et musique (aucune) valid\u00e9s explicitement avant toute production."
+      },
+      "metadata": {
+        "render_runtime_options_presented": [
+          "remotion",
+          "hyperframes",
+          "ffmpeg"
+        ],
+        "render_runtime_selected": "remotion",
+        "note": "Les deux runtimes de composition disponibles sur la machine (Remotion et HyperFrames) ont \u00e9t\u00e9 pr\u00e9sent\u00e9s \u00e0 l'utilisateur avec leurs compromis avant verrouillage."
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "philips-tas2000w-teardown",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "idea",
+          "category": "pipeline_selection",
+          "subject": "Pipeline pour un montage \u00e0 partir de 31 min de rushes GoPro d'un d\u00e9montage",
+          "options_considered": [
+            {
+              "option_id": "hybrid",
+              "label": "hybrid",
+              "score": 0.95,
+              "reason": "Footage source comme ancre + couche support l\u00e9g\u00e8re (cartons d'\u00e9tape, recadrages). Correspond exactement \u00e0 un montage footage-led avec overlays."
+            },
+            {
+              "option_id": "clip-factory",
+              "label": "clip-factory",
+              "score": 0.3,
+              "reason": "Con\u00e7u pour extraire N clips courts ind\u00e9pendants d'une source longue.",
+              "rejected_because": "L'utilisateur veut UNE vid\u00e9o, pas N clips sociaux."
+            },
+            {
+              "option_id": "documentary-montage",
+              "label": "documentary-montage",
+              "score": 0.15,
+              "reason": "Montage th\u00e9matique par r\u00e9cup\u00e9ration de footage externe (Pexels, Archive.org).",
+              "rejected_because": "Va chercher du stock externe ; ici toute la mati\u00e8re est fournie par l'utilisateur."
+            },
+            {
+              "option_id": "talking-head",
+              "label": "talking-head",
+              "score": 0.25,
+              "reason": "Vid\u00e9os port\u00e9es par un locuteur face cam\u00e9ra.",
+              "rejected_because": "Seules les 50 premi\u00e8res secondes sont du face cam\u00e9ra ; le reste est du d\u00e9montage aux mains."
+            }
+          ],
+          "selected": "hybrid",
+          "reason": "Le footage source est l'ancre et doit rester visuellement primaire ; les cartons d'\u00e9tape ne sont l\u00e0 que pour marquer les transitions, faute de plans de coupe.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "idea",
+          "category": "render_runtime_selection",
+          "subject": "Moteur de composition pour le rendu final",
+          "options_considered": [
+            {
+              "option_id": "remotion",
+              "label": "Remotion",
+              "score": 0.9,
+              "reason": "Disponible (Node 24, node_modules pr\u00e9sents). Compose le footage (<OffthreadVideo>) et les cartons React dans une seule passe ; la pile de composants existe d\u00e9j\u00e0 dans remotion-composer/."
+            },
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames",
+              "score": 0.5,
+              "reason": "Disponible et v\u00e9rifi\u00e9 (doctor OK, v0.8.40, Node 24, ffmpeg OK). Pertinent pour des cartons HTML/GSAP tr\u00e8s typographiques.",
+              "rejected_because": "Moins naturel pour du footage-led ; on perdrait la pile de composants React d\u00e9j\u00e0 pr\u00e9sente. Choix de l'utilisateur en connaissance de cause."
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg seul",
+              "score": 0.35,
+              "reason": "Toujours disponible, rendu le plus rapide.",
+              "rejected_because": "Aucune couche support possible : pas de cartons d'\u00e9tape, donc aucun marquage des 12 \u00e9tapes \u2014 ce qui est pr\u00e9cis\u00e9ment la demande."
+            }
+          ],
+          "selected": "remotion",
+          "reason": "Les deux runtimes disponibles ont \u00e9t\u00e9 pr\u00e9sent\u00e9s \u00e0 l'utilisateur avec leurs compromis ; il a explicitement choisi Remotion. C'est aussi le choix qui compose footage + cartons en une passe.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.95
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "idea",
+          "category": "music_source",
+          "subject": "Musique de fond",
+          "options_considered": [
+            {
+              "option_id": "none",
+              "label": "Aucune musique, son direct seul",
+              "score": 0.85,
+              "reason": "Sur un d\u00e9montage, les bruits de clips et de vis font partie de l'information. L'audio GoPro est d\u00e9j\u00e0 r\u00e9verb\u00e9rant : une nappe musicale masquerait la voix."
+            },
+            {
+              "option_id": "generated",
+              "label": "Musique g\u00e9n\u00e9r\u00e9e (ElevenLabs / Suno)",
+              "score": 0.4,
+              "reason": "Les deux providers sont configur\u00e9s dans la registry.",
+              "rejected_because": "Non retenu par l'utilisateur. Note : sur le projet lacher-prise-entreprise, ElevenLabs et Suno avaient renvoy\u00e9 401 malgr\u00e9 status=available."
+            },
+            {
+              "option_id": "library",
+              "label": "Piste fournie par l'utilisateur",
+              "score": 0.5,
+              "reason": "D\u00e9p\u00f4t dans music_library/.",
+              "rejected_because": "music_library/ n'existe pas sur la machine et l'utilisateur n'a pas fourni de piste."
+            }
+          ],
+          "selected": "none",
+          "reason": "Choix explicite de l'utilisateur, coh\u00e9rent avec le genre : le son direct porte l'information.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "idea",
+          "category": "concept_selection",
+          "subject": "Dur\u00e9e cible et traitement de la narration",
+          "options_considered": [
+            {
+              "option_id": "guide7",
+              "label": "Guide ~7 min, narration conserv\u00e9e",
+              "score": 0.9,
+              "reason": "Garde les 12 \u00e9tapes et les conseils concrets ; coupe les silences et les plages sans progr\u00e8s. Le plus utile \u00e0 qui veut r\u00e9parer la sienne."
+            },
+            {
+              "option_id": "condense4",
+              "label": "Condens\u00e9 ~4 min",
+              "score": 0.6,
+              "reason": "Une phrase-cl\u00e9 par \u00e9tape.",
+              "rejected_because": "Perd les conseils pratiques (par quel c\u00f4t\u00e9 attaquer, o\u00f9 sont les clips) qui font la valeur du contenu."
+            },
+            {
+              "option_id": "silent",
+              "label": "Montage muet ~2:30",
+              "score": 0.4,
+              "reason": "Musique + cartons, images acc\u00e9l\u00e9r\u00e9es.",
+              "rejected_because": "Supprime toute l'expertise verbalis\u00e9e."
+            },
+            {
+              "option_id": "long12",
+              "label": "Long ~12 min",
+              "score": 0.5,
+              "reason": "Coupe des silences seulement.",
+              "rejected_because": "Conserve ~5 min de blocage sans progr\u00e8s (\u00e9tape 7), contraire \u00e0 la demande de raccourcir."
+            }
+          ],
+          "selected": "guide7",
+          "reason": "Choix explicite de l'utilisateur. 29 plans retenus sur 1896,7 s de rushes, soit 403,8 s de footage + 28,2 s de cartons \u2248 7 min 58.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.85
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "scene_plan",
+          "category": "playbook_selection",
+          "subject": "Traitement du cadrage face au plan large fixe unique",
+          "options_considered": [
+            {
+              "option_id": "per_span",
+              "label": "Recadrage num\u00e9rique choisi plan par plan (5 cadrages)",
+              "score": 0.9,
+              "reason": "L'action alterne entre le plan de travail (bas du cadre) et les objets tenus en l'air (haut du cadre). Un cadrage a \u00e9t\u00e9 assign\u00e9 \u00e0 chacun des 29 plans apr\u00e8s inspection d'une frame par plan."
+            },
+            {
+              "option_id": "single_crop",
+              "label": "Un recadrage fixe unique pour tout",
+              "score": 0.3,
+              "reason": "Simple, z\u00e9ro risque.",
+              "rejected_because": "Test\u00e9 et rejet\u00e9 : aucun cadrage unique ne couvre \u00e0 la fois les manipulations sur le bureau et les pi\u00e8ces montr\u00e9es en l'air \u2014 v\u00e9rification visuelle \u00e0 l'appui."
+            },
+            {
+              "option_id": "no_crop",
+              "label": "Aucun recadrage, plan large d'origine partout",
+              "score": 0.45,
+              "reason": "Fid\u00e8le au tournage.",
+              "rejected_because": "Le sujet occupe moins d'un tiers du cadre ; la bouteille et le mug mangent le reste. Les pi\u00e8ces d\u00e9mont\u00e9es deviennent illisibles."
+            }
+          ],
+          "selected": "per_span",
+          "reason": "Cadrage assign\u00e9 par plan apr\u00e8s contr\u00f4le visuel de 29 frames, puis re-contr\u00f4le des 29 recadrages appliqu\u00e9s.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.8
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "edit",
+          "category": "fallback_decision",
+          "subject": "Piste audio du rendu Remotion",
+          "options_considered": [
+            {
+              "option_id": "separate_audio",
+              "label": "Piste audio continue construite en ffmpeg, pass\u00e9e en audio.narration.src",
+              "score": 0.9,
+              "reason": "VideoScene dans Explainer.tsx rend OffthreadVideo avec l'attribut `muted` cod\u00e9 en dur : le son des plans vid\u00e9o est supprim\u00e9. La seule voie audio est audio.narration.src."
+            },
+            {
+              "option_id": "video_audio",
+              "label": "Compter sur le son des plans vid\u00e9o",
+              "score": 0.0,
+              "reason": "Voie naturelle.",
+              "rejected_because": "Impossible : `muted` est cod\u00e9 en dur dans VideoScene (remotion-composer/src/Explainer.tsx). Le rendu serait muet."
+            }
+          ],
+          "selected": "separate_audio",
+          "reason": "La piste audio est construite en ffmpeg avec exactement les m\u00eames dur\u00e9es de plans, plus des silences aux emplacements des cartons \u2014 la timeline audio est donc identique \u00e0 la timeline vid\u00e9o au centi\u00e8me de seconde.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-007",
+          "stage": "edit",
+          "category": "fallback_decision",
+          "subject": "M\u00e9thode de jump-cut sur une source 59,94 fps",
+          "options_considered": [
+            {
+              "option_id": "trim_concat",
+              "label": "Extraction par plan puis concat (trim + concat)",
+              "score": 1.0,
+              "reason": "Chaque plan est encod\u00e9 s\u00e9par\u00e9ment avec -ss/-t puis assembl\u00e9 ; la somme des dur\u00e9es est pr\u00e9serv\u00e9e exactement."
+            },
+            {
+              "option_id": "select_setpts",
+              "label": "Filtre select + setpts=N/FRAME_RATE/TB",
+              "score": 0.0,
+              "reason": "Approche courante.",
+              "rejected_because": "Renum\u00e9rote les frames au framerate SOURCE : sur une source haute-fps, l'image est comprim\u00e9e pendant que l'audio garde sa longueur r\u00e9elle \u2192 d\u00e9synchronisation. Bug d\u00e9j\u00e0 rencontr\u00e9 sur le projet lacher-prise-entreprise."
+            }
+          ],
+          "selected": "trim_concat",
+          "reason": "Seule m\u00e9thode s\u00fbre sur une source 59,94 fps ramen\u00e9e \u00e0 30 fps.",
+          "user_visible": false,
+          "user_approved": false,
+          "confidence": 1.0
+        }
+      ]
+    },
+    "source_media_review": {
+      "version": "1.0",
+      "files": [
+        {
+          "path": "sources/GX010030.MP4",
+          "media_type": "video",
+          "reviewed": true,
+          "technical_probe": {
+            "duration_seconds": 711.722667,
+            "resolution": "1920x1080",
+            "fps": 59.94,
+            "codec": "hevc",
+            "audio_codec": "aac",
+            "sample_rate": 48000,
+            "channels": 2,
+            "file_size_bytes": 4000750106,
+            "bitrate_kbps": 44969.764
+          },
+          "content_summary": "GoPro fixe en plan large sur un bureau. Intro face camera (0:02-0:51) : presentation de l'enceinte Philips TAS2000W trouvee dans une riviere, comportement 'fantome' (s'allume/s'eteint), objectif = ouvrir, secher, reparer. Puis debut du demontage : tentatives d'ouverture au spudger plastique et carte bancaire, reperage du bon cote, mise au jour des clips (8 par cote), radiateur passif ('caisse de resonance') colle qui casse a 5:25, acces a la zone LED, premieres vis cruciformes Philips, premiere nappe deconnectee, bloc batterie apparent, puis meme operation sur l'autre cote avec de l'eau qui sort.",
+          "transcript_summary": "Narration francaise continue du demonteur, ton decontracte et honnete ('je vais y aller a la rache', 'ah merde, je l'ai pete'). Explique ce qu'il fait et pourquoi. Contient des conseils utiles (quel cote attaquer, ou sont les clips).",
+          "representative_frames": [
+            "projects/philips-tas2000w-teardown/analysis/frames/f00000.jpg",
+            "projects/philips-tas2000w-teardown/analysis/frames/f00300.jpg",
+            "projects/philips-tas2000w-teardown/analysis/frames/f00600.jpg"
+          ],
+          "quality_risks": [
+            "Plan unique fixe, tres large : les details (vis, nappes, clips) sont petits dans le cadre, un recadrage/zoom numerique sera souvent necessaire",
+            "Fisheye GoPro non corrige",
+            "Audio capte par le micro GoPro : reverberation de piece, manipulations d'outils bruyantes, transcription auto degradee par moments",
+            "Longues plages sans parole ni progres visible (prying repetitif) : jusqu'a 2-3 min d'affilee",
+            "Le sujet quitte le cadre / se penche hors champ a plusieurs reprises"
+          ],
+          "usable_for": [
+            "footage hero",
+            "narration source",
+            "chapitrage"
+          ]
+        },
+        {
+          "path": "sources/GX020030.MP4",
+          "media_type": "video",
+          "reviewed": true,
+          "technical_probe": {
+            "duration_seconds": 711.711,
+            "resolution": "1920x1080",
+            "fps": 59.94,
+            "codec": "hevc",
+            "audio_codec": "aac",
+            "sample_rate": 48000,
+            "channels": 2,
+            "file_size_bytes": 4001281289,
+            "bitrate_kbps": 44976.472
+          },
+          "content_summary": "Suite directe (meme cadrage). Constat d'eau sur les circuits et de gresillement, blocage : le bloc interne est monobloc et tout est colle/silicone. Deconnexion de nappes, decouverte que ce qu'il prenait pour la batterie est en fait le bloc connecteurs de charge. Renoncement au remontage a l'identique, decision de couper. Fin de segment : decouverte que la housse tissu se separe du corps plastique, ce qui donne acces a de nouvelles vis.",
+          "transcript_summary": "Narration francaise continue. Beaucoup de verbalisation de blocage ('je suis un peu bloque', 'je ne vois pas trop comment m'y attaquer sans tout peter'). Segment le plus lent du tournage.",
+          "representative_frames": [
+            "projects/philips-tas2000w-teardown/analysis/frames/f00720.jpg",
+            "projects/philips-tas2000w-teardown/analysis/frames/f01100.jpg",
+            "projects/philips-tas2000w-teardown/analysis/frames/f01400.jpg"
+          ],
+          "quality_risks": [
+            "Segment a plus faible densite d'information : ~4 minutes de blocage sans progres visible (env. 14:20-17:00 global)",
+            "Memes risques techniques que GX010030 (plan fixe large, fisheye, audio GoPro)"
+          ],
+          "usable_for": [
+            "footage hero",
+            "narration source",
+            "candidat principal aux coupes"
+          ]
+        },
+        {
+          "path": "sources/GX030030.MP4",
+          "media_type": "video",
+          "reviewed": true,
+          "technical_probe": {
+            "duration_seconds": 473.289483,
+            "resolution": "1920x1080",
+            "fps": 59.94,
+            "codec": "hevc",
+            "audio_codec": "aac",
+            "sample_rate": 48000,
+            "channels": 2,
+            "file_size_bytes": 2662026134,
+            "bitrate_kbps": 44996.159
+          },
+          "content_summary": "Partie la plus riche du tournage. Housse tissu retiree, chassis plastique noir a nu : declipsage complet, annotation au marqueur du panneau de commande, devissage methodique et tri des vis, acces au haut-parleur (4 ohms / 10 W), bande de colle retiree, panneau colle de l'interieur, eau qui perle sous pression, connecteur USB-C, vis plus petites noyees dans la colle, nappe entierement siliconee, extraction par l'avant. Se termine sur la carte electronique accessible.",
+          "transcript_summary": "Narration francaise continue, plus technique et plus positive. Contient la critique de fond du produit : tout est colle au nom de l'etancheite, l'etancheite a quand meme lache, et le produit devient irreparable.",
+          "representative_frames": [
+            "projects/philips-tas2000w-teardown/analysis/frames/f01600.jpg",
+            "projects/philips-tas2000w-teardown/analysis/frames/f01760.jpg",
+            "projects/philips-tas2000w-teardown/analysis/frames/f01880.jpg"
+          ],
+          "quality_risks": [
+            "Le sujet se penche souvent tres pres de la camera, les pieces sortent parfois du cadre",
+            "Devissage long et repetitif (plusieurs plages de 30-60 s)",
+            "Le demontage n'est pas 'termine' proprement : le plan s'arrete alors qu'il extrait encore une nappe, il n'y a pas de plan final de toutes les pieces etalees"
+          ],
+          "usable_for": [
+            "footage hero",
+            "narration source",
+            "climax du montage"
+          ]
+        }
+      ],
+      "summary": "Trois rushes GoPro consecutifs, 1920x1080 a 59.94 fps, HEVC, audio AAC stereo : 711.7 s + 711.7 s + 473.3 s = 1896.7 s au total (31 min 37 s). Un seul angle fixe en plan large sur un bureau, aucun plan de coupe, aucun gros plan dedie, aucune image fixe ni asset externe fourni. Narration francaise continue du demonteur sur la quasi-totalite de la duree (transcription locale faster-whisper 'small' realisee : 96 + ~50 + ~60 segments). Le demontage reel couvre environ 12 etapes identifiables, du premier declipsage jusqu'a la mise a nu de la carte electronique. Il n'existe ni plan d'ouverture produit, ni plan final des pieces etalees, ni b-roll.",
+      "planning_implications": [
+        "La narration francaise est le meilleur fil conducteur disponible : elle nomme les etapes et porte la valeur du contenu. La conserver comme piste audio principale plutot que de la remplacer par une voix off generee.",
+        "Le plan large fixe rend les details illisibles : prevoir un recadrage/zoom numerique (crop 1080p -> zone d'interet) sur les moments de manipulation fine (vis, nappes, clips), sinon le spectateur ne verra pas ce qui est demonte.",
+        "Il n'y a aucun plan de coupe : les raccords entre etapes doivent etre portes par des cartons de chapitre (support layer), pas par du b-roll inexistant.",
+        "Le tournage contient de longues plages sans progres (surtout GX020030, env. 14:20-17:00 global) : ce sont les candidates prioritaires a la coupe ou a l'acceleration.",
+        "La transcription 'small' comporte des erreurs de vocabulaire technique (ex. 'ses amos' pour 'ciseau', 'naps' pour 'nappes'). Si des sous-titres brules sont retenus, re-transcrire en 'large-v3' avant la generation des sous-titres.",
+        "Source 59.94 fps : pour les jump-cuts, utiliser trim/atrim + concat (jamais select+setpts) et fixer le fps en sortie apres le concat, sinon desynchronisation audio.",
+        "Il manque un plan final 'toutes les pieces etalees' : la fin devra etre resolue par un carton de conclusion ou une derniere image tenue, a valider avec l'utilisateur.",
+        "Aucun music_library/ sur la machine : le plan musique doit etre decide explicitement (generation API, apport utilisateur, ou sans musique)."
+      ],
+      "metadata": {
+        "global_timeline": "GX010030 = 0-711.7 s, GX020030 = 711.7-1423.4 s, GX030030 = 1423.4-1896.7 s",
+        "analysis_assets": "projects/philips-tas2000w-teardown/analysis/ (96 frames a 20 s d'intervalle, 6 planches contact, 3 transcriptions JSON)",
+        "transcription_model": "faster-whisper small, langue fr, local"
+      }
+    }
+  },
+  "style_playbook": "flat-motion-graphics",
+  "cost_snapshot": {
+    "spent_usd": 0.0,
+    "currency": "USD"
+  }
+}

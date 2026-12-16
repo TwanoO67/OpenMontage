@@ -1,0 +1,462 @@
+{
+  "version": "1.0",
+  "project_id": "philips-tas2000w-teardown",
+  "pipeline_type": "hybrid",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-09-16T08:01:09.863055+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "style_playbook": "flat-motion-graphics",
+      "scenes": [
+        {
+          "id": "sc-title",
+          "type": "text_card",
+          "description": "Carton de titre d'ouverture",
+          "start_seconds": 0.0,
+          "end_seconds": 3.0,
+          "overlay_notes": "hero_title plein \u00e9cran"
+        },
+        {
+          "id": "sc-ch00-00",
+          "type": "broll",
+          "description": "Intro \u2014 plan 1 : Hello ! Je vais vous faire un petit vid\u00e9o aujourd'hui pour vous monter comment je tente de d\u00e9monter une enceinte Bluetooth TAS-2000W de chez Philips. Je n'ai pas trouv\u00e9 de plan sur",
+          "start_seconds": 3.0,
+          "end_seconds": 19.6,
+          "script_section_id": "ch00",
+          "framing": "plan large d'origine, sans recadrage",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch00-01",
+          "type": "broll",
+          "description": "Intro \u2014 plan 2 : Et j'esp\u00e8re que peut-\u00eatre \u00e7a aidera d'autres personnes \u00e0 pouvoir r\u00e9parer la leur gratuitement. La mienne je l'ai trouv\u00e9e dans une rivi\u00e8re, l'enseinte est cens\u00e9e \u00eatre \u00e9tanche mais p",
+          "start_seconds": 19.6,
+          "end_seconds": 48.9,
+          "script_section_id": "ch00",
+          "framing": "plan large d'origine, sans recadrage",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch01-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 1 \u2014 Par o\u00f9 ouvrir la coque",
+          "start_seconds": 48.9,
+          "end_seconds": 50.5,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch01-00",
+          "type": "broll",
+          "description": "1 \u2014 Par o\u00f9 ouvrir la coque \u2014 plan 1 : Et je vais essayer du coup de l'ouvrir. Donc l\u00e0 j'ai mis mon petit",
+          "start_seconds": 50.5,
+          "end_seconds": 58.2,
+          "script_section_id": "ch01",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch01-01",
+          "type": "broll",
+          "description": "1 \u2014 Par o\u00f9 ouvrir la coque \u2014 plan 2 : Par contre on voit bien que c'est bien plus simple d'acc\u00e9der. Si vous avez \u00e0 glisser quelque chose pour conseiller de le faire de ce c\u00f4t\u00e9, \u00e7a marche bien. De l'autre il n'y a rien.",
+          "start_seconds": 58.2,
+          "end_seconds": 77.3,
+          "script_section_id": "ch01",
+          "framing": "recadrage gauche plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch02-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 2 \u2014 8 clips par c\u00f4t\u00e9",
+          "start_seconds": 77.3,
+          "end_seconds": 78.9,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch02-00",
+          "type": "broll",
+          "description": "2 \u2014 8 clips par c\u00f4t\u00e9 \u2014 plan 1 : Effectivement il y avait des clips de ce c\u00f4t\u00e9. L\u00e0 vous voyez le c\u00f4t\u00e9 o\u00f9 il y a les petits supports et il y en avait 8 donc de chaque c\u00f4t\u00e9 pour acc\u00e9der un genre de petit encent de p",
+          "start_seconds": 78.9,
+          "end_seconds": 104.7,
+          "script_section_id": "ch02",
+          "framing": "recadrage gauche plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch03-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 3 \u2014 Le radiateur passif casse",
+          "start_seconds": 104.7,
+          "end_seconds": 106.3,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch03-00",
+          "type": "broll",
+          "description": "3 \u2014 Le radiateur passif casse \u2014 plan 1 : Et en fait l\u00e0, par contre, \u00e7a se d\u00e9colle assez facilement. Ah merde, je l'ai p\u00e9t\u00e9. C'\u00e9tait totalement coll\u00e9. \u00c7a sent la boue \u00e0 l'int\u00e9rieur donc pas bon signe pour moi. Heureusement",
+          "start_seconds": 106.3,
+          "end_seconds": 130.3,
+          "script_section_id": "ch03",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch03-01",
+          "type": "broll",
+          "description": "3 \u2014 Le radiateur passif casse \u2014 plan 2 : Dommage. En fait, elle est gliss\u00e9e dans le joint et coll\u00e9e. Si vous arrivez \u00e0 faire levier un endroit, il y a peut-\u00eatre moyen de la d\u00e9coller.",
+          "start_seconds": 130.3,
+          "end_seconds": 145.0,
+          "script_section_id": "ch03",
+          "framing": "recadrage haut (objet tenu en l'air)",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch04-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 4 \u2014 Zone LED : vis, nappe, batterie",
+          "start_seconds": 145.0,
+          "end_seconds": 146.6,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch04-00",
+          "type": "broll",
+          "description": "4 \u2014 Zone LED : vis, nappe, batterie \u2014 plan 1 : Il va faire sortir de cet axe l\u00e0. Donc l\u00e0 on acc\u00e8de \u00e0 la partie \u00e0 la partie des",
+          "start_seconds": 146.6,
+          "end_seconds": 158.1,
+          "script_section_id": "ch04",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch04-01",
+          "type": "broll",
+          "description": "4 \u2014 Zone LED : vis, nappe, batterie \u2014 plan 2 : Il fallait bien pousser en m\u00eame temps qu'on tourne. Je le fais \u00e0 la pince. Et apr\u00e8s \u00e7a vient vers l'avant. Comme \u00e7a. Et l\u00e0 on a acc\u00e8s \u00e0 une petite nappe. C'est facile \u00e0 d\u00e9solidaris",
+          "start_seconds": 158.1,
+          "end_seconds": 185.7,
+          "script_section_id": "ch04",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch04-02",
+          "type": "broll",
+          "description": "4 \u2014 Zone LED : vis, nappe, batterie \u2014 plan 3 : OK. On y va un bloc batterie qui m'a l'air \u00e0 peu pr\u00e8s \u00e9tanche.",
+          "start_seconds": 185.7,
+          "end_seconds": 196.9,
+          "script_section_id": "ch04",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch05-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 5 \u2014 Autre c\u00f4t\u00e9 : l'eau sort",
+          "start_seconds": 196.9,
+          "end_seconds": 198.5,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch05-00",
+          "type": "broll",
+          "description": "5 \u2014 Autre c\u00f4t\u00e9 : l'eau sort \u2014 plan 1 : C'est assez facile. On va voir si je m'en sors mieux pour d\u00e9clipser ce truc l\u00e0. On va penser \u00e0 quoi \u00e7a ressemble.",
+          "start_seconds": 198.5,
+          "end_seconds": 211.7,
+          "script_section_id": "ch05",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch05-01",
+          "type": "broll",
+          "description": "5 \u2014 Autre c\u00f4t\u00e9 : l'eau sort \u2014 plan 2 : Pas mal, je suis arriv\u00e9. L\u00e0, j'ai de l'eau l\u00e0. J'ai sorti l'eau qui \u00e9tait dedans. C'est sur la base. Donc l\u00e0, on exc\u00e8de de l'autre c\u00f4t\u00e9. M\u00eame principe. Une petite zone pour les LED",
+          "start_seconds": 211.7,
+          "end_seconds": 232.5,
+          "script_section_id": "ch05",
+          "framing": "recadrage droite plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch06-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 6 \u2014 \u00c7a gr\u00e9sille, l'eau est sur les circuits",
+          "start_seconds": 232.5,
+          "end_seconds": 234.1,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch06-00",
+          "type": "broll",
+          "description": "6 \u2014 \u00c7a gr\u00e9sille, l'eau est sur les circuits \u2014 plan 1 : Dans des bruits bizarres. Sur mon de l'eau, sur les circuits. \u00c7a n'a pas aim\u00e9 que je la bouge.",
+          "start_seconds": 234.1,
+          "end_seconds": 241.9,
+          "script_section_id": "ch06",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch06-01",
+          "type": "broll",
+          "description": "6 \u2014 \u00c7a gr\u00e9sille, l'eau est sur les circuits \u2014 plan 2 : \u00c7a gr\u00e9sit, c'est vraiment pas top. Je suis peur qu'il y ait une partie importante, style de batterie ou quoi qu'il prend, qui est pris l'eau. Si \u00e7a commence \u00e0 fumer, je vais le jet",
+          "start_seconds": 241.9,
+          "end_seconds": 255.1,
+          "script_section_id": "ch06",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch07-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 7 \u2014 Blocage : tout est monobloc et coll\u00e9",
+          "start_seconds": 255.1,
+          "end_seconds": 256.7,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch07-00",
+          "type": "broll",
+          "description": "7 \u2014 Blocage : tout est monobloc et coll\u00e9 \u2014 plan 1 : Tout \u00e0 l'air d'\u00eatre monobloc. Acc\u00e8s aux batteries l\u00e0, que je pouvais \u00e9ventuellement d\u00e9brancher, mais m\u00eame l\u00e0, elles ont \u00e9t\u00e9 coll\u00e9es.",
+          "start_seconds": 256.7,
+          "end_seconds": 271.5,
+          "script_section_id": "ch07",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch07-01",
+          "type": "broll",
+          "description": "7 \u2014 Blocage : tout est monobloc et coll\u00e9 \u2014 plan 2 : Je suis un peu bloqu\u00e9 l\u00e0. Je vous avoue que l\u00e0, je ne vois pas trop comment je peux m'y attaquer sans tout p\u00e9ter.",
+          "start_seconds": 271.5,
+          "end_seconds": 280.3,
+          "script_section_id": "ch07",
+          "framing": "recadrage droite plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch07-02",
+          "type": "broll",
+          "description": "7 \u2014 Blocage : tout est monobloc et coll\u00e9 \u2014 plan 3 : Non, en fait l\u00e0, ce n'est pas la batterie du tout. Ce n'est pas la batterie, c'est les connecteurs de charge en fait. La batterie, elle est derri\u00e8re.",
+          "start_seconds": 280.3,
+          "end_seconds": 290.1,
+          "script_section_id": "ch07",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch08-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 8 \u2014 Renoncer au remontage",
+          "start_seconds": 290.1,
+          "end_seconds": 291.7,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch08-00",
+          "type": "broll",
+          "description": "8 \u2014 Renoncer au remontage \u2014 plan 1 : On voit pour l'instant une seule enceinte qui a l'air ici. Elle a l'oppos\u00e9 du bloc de commande, pas vraiment. Un quart de tour \u00e0 droite. De l'autre c\u00f4t\u00e9, il n'y a rien. Et l\u00e0, il n",
+          "start_seconds": 291.7,
+          "end_seconds": 305.5,
+          "script_section_id": "ch08",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch08-01",
+          "type": "broll",
+          "description": "8 \u2014 Renoncer au remontage \u2014 plan 2 : Du coup, je vais peut-\u00eatre abandonner le fait de la remonter. Et je vais tout sectionner.",
+          "start_seconds": 305.5,
+          "end_seconds": 314.3,
+          "script_section_id": "ch08",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch09-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 9 \u2014 La housse tissu se s\u00e9pare",
+          "start_seconds": 314.3,
+          "end_seconds": 315.9,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch09-00",
+          "type": "broll",
+          "description": "9 \u2014 La housse tissu se s\u00e9pare \u2014 plan 1 : Je passe tout autour l\u00e0, en esp\u00e9rant que peut-\u00eatre je peux d\u00e9solidariser le tissu de la partie plastique \u00e0 l'int\u00e9rieur. Ce qui me donnerait peut-\u00eatre acc\u00e8s \u00e0 d'autres vis. Ce qui m",
+          "start_seconds": 315.9,
+          "end_seconds": 332.1,
+          "script_section_id": "ch09",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch09-01",
+          "type": "broll",
+          "description": "9 \u2014 La housse tissu se s\u00e9pare \u2014 plan 2 : \u00c7a se s\u00e9pare, c'est pas mal.",
+          "start_seconds": 332.1,
+          "end_seconds": 343.3,
+          "script_section_id": "ch09",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch09-02",
+          "type": "broll",
+          "description": "9 \u2014 La housse tissu se s\u00e9pare \u2014 plan 3 : On va peut-\u00eatre r\u00e9ussir \u00e0 tout d\u00e9clipser. Conception int\u00e9ressante.",
+          "start_seconds": 343.3,
+          "end_seconds": 352.1,
+          "script_section_id": "ch09",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch10-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 10 \u2014 Tout d\u00e9clipser, puis annoter",
+          "start_seconds": 352.1,
+          "end_seconds": 353.7,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch10-00",
+          "type": "broll",
+          "description": "10 \u2014 Tout d\u00e9clipser, puis annoter \u2014 plan 1 : Super, l\u00e0 on va d\u00e9clipser tout \u00e7a. Tout \u00e7a, c'est coll\u00e9 bien s\u00fbr, sinon \u00e7a ne serait pas dr\u00f4le. Mais si on fait un peu le bourrin, je pense qu'on va finir par arriver. Apr\u00e8s, on ar",
+          "start_seconds": 353.7,
+          "end_seconds": 382.5,
+          "script_section_id": "ch10",
+          "framing": "plan large d'origine, sans recadrage",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch10-01",
+          "type": "broll",
+          "description": "10 \u2014 Tout d\u00e9clipser, puis annoter \u2014 plan 2 : Je vais tout de suite anot\u00e9. Pas m'y perdre.",
+          "start_seconds": 382.5,
+          "end_seconds": 388.3,
+          "script_section_id": "ch10",
+          "framing": "plan large d'origine, sans recadrage",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch11-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 11 \u2014 Vis tri\u00e9es, haut-parleur 4 \u03a9 / 10 W",
+          "start_seconds": 388.3,
+          "end_seconds": 389.9,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch11-00",
+          "type": "broll",
+          "description": "11 \u2014 Vis tri\u00e9es, haut-parleur 4 \u03a9 / 10 W \u2014 plan 1 : On a acc\u00e8s \u00e0 un peu plus de trucs de ce c\u00f4t\u00e9-l\u00e0. Quelques vis pour acc\u00e9der haut par l'heure. Vous vous entendez qui est sorti. \u00c7a explique l'\u00e9tat de mon mod\u00e8le.",
+          "start_seconds": 389.9,
+          "end_seconds": 409.7,
+          "script_section_id": "ch11",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch11-01",
+          "type": "broll",
+          "description": "11 \u2014 Vis tri\u00e9es, haut-parleur 4 \u03a9 / 10 W \u2014 plan 2 : Petit haut par l'heure. Du coup, 4 ohms, 10 watts. Je vais mettre \u00e7a le probl\u00e8me chez vous. Je pense que \u00e7a peut se retrouver facilement.",
+          "start_seconds": 409.7,
+          "end_seconds": 420.5,
+          "script_section_id": "ch11",
+          "framing": "recadrage droite plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch12-card",
+          "type": "text_card",
+          "description": "Carton d'\u00e9tape : 12 \u2014 Le verdict : coll\u00e9 de l'int\u00e9rieur",
+          "start_seconds": 420.5,
+          "end_seconds": 422.1,
+          "overlay_notes": "text_card plein \u00e9cran, 1,6 s"
+        },
+        {
+          "id": "sc-ch12-00",
+          "type": "broll",
+          "description": "12 \u2014 Le verdict : coll\u00e9 de l'int\u00e9rieur \u2014 plan 1 : Et \u00e0 partir de l\u00e0, on peut voir que le panneau a l'air d'avoir \u00e9t\u00e9 coll\u00e9 de l'int\u00e9rieur. C'est p\u00e9nible. C'est tendance \u00e0 vouloir tout coller pour faire des designs \u00e9tanges. Au fina",
+          "start_seconds": 422.1,
+          "end_seconds": 446.3,
+          "script_section_id": "ch12",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch12-01",
+          "type": "broll",
+          "description": "12 \u2014 Le verdict : coll\u00e9 de l'int\u00e9rieur \u2014 plan 2 : Je vais vous demander pourquoi je gal\u00e8re autant \u00e0 enlever des vis. M\u00eame les vis ont \u00e9t\u00e9 noy\u00e9es dans la colle. On acc\u00e8de au connecteur.",
+          "start_seconds": 446.3,
+          "end_seconds": 461.1,
+          "script_section_id": "ch12",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-ch12-02",
+          "type": "broll",
+          "description": "12 \u2014 Le verdict : coll\u00e9 de l'int\u00e9rieur \u2014 plan 3 : Cette nappe a \u00e9t\u00e9 totalement coll\u00e9e au silicone.",
+          "start_seconds": 461.1,
+          "end_seconds": 471.9,
+          "script_section_id": "ch12",
+          "framing": "recadrage centre plan de travail",
+          "movement": "cam\u00e9ra fixe (GoPro sur pied)",
+          "overlay_notes": "aucun overlay \u2014 le footage source reste primaire"
+        },
+        {
+          "id": "sc-end",
+          "type": "text_card",
+          "description": "Carton de conclusion (le tournage n'a pas de plan final)",
+          "start_seconds": 471.9,
+          "end_seconds": 477.9,
+          "overlay_notes": "hero_title plein \u00e9cran"
+        }
+      ],
+      "metadata": {
+        "anchor_rules": "Le footage source occupe 100 % du cadre sur tous les plans broll ; aucun overlay simultan\u00e9.",
+        "support_rules": "Les cartons sont plein \u00e9cran et n'apparaissent jamais par-dessus le footage \u2014 densit\u00e9 d'overlay simultan\u00e9 = 0.",
+        "safe_zones": "Sans objet : aucun texte superpos\u00e9 au footage.",
+        "variant_rules": "Livrable unique 16:9 1920x1080 30 fps. Aucune variante verticale pr\u00e9vue : le plan large d'origine ne survit pas \u00e0 un recadrage 9:16.",
+        "overlay_density_limits": "0 overlay simultan\u00e9 sur le footage"
+      }
+    }
+  },
+  "style_playbook": "flat-motion-graphics",
+  "cost_snapshot": {
+    "spent_usd": 0.0,
+    "currency": "USD"
+  }
+}

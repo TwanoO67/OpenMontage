@@ -1,0 +1,198 @@
+{
+  "version": "1.0",
+  "project_id": "lacher-prise-entreprise",
+  "pipeline_type": "hybrid",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-06-23T11:14:58.751692+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "render_runtime": "remotion",
+      "renderer_family": "presenter",
+      "cuts": [
+        {
+          "id": "base",
+          "source": "assets/video/lucas_tight.mp4",
+          "in_seconds": 0.0,
+          "out_seconds": 182.57,
+          "reason": "Anchor cut: source resserr\u00e9e par jump-cuts (trim+concat de 96 keep-spans). Jou\u00e9 en continu, plein-bleed, passe en PiP haut pendant les sch\u00e9mas."
+        }
+      ],
+      "overlays": [
+        {
+          "asset_id": "title_open",
+          "start_seconds": 0.25,
+          "end_seconds": 3.4,
+          "position": {
+            "x": 540,
+            "y": 300
+          }
+        },
+        {
+          "asset_id": "section_1",
+          "start_seconds": 14.6,
+          "end_seconds": 31.5,
+          "position": {
+            "x": 140,
+            "y": 60
+          }
+        },
+        {
+          "asset_id": "schema_S1",
+          "start_seconds": 15.5,
+          "end_seconds": 31.5,
+          "position": {
+            "x": 540,
+            "y": 1230
+          }
+        },
+        {
+          "asset_id": "section_2",
+          "start_seconds": 32.5,
+          "end_seconds": 44.0,
+          "position": {
+            "x": 140,
+            "y": 60
+          }
+        },
+        {
+          "asset_id": "schema_S2",
+          "start_seconds": 63.0,
+          "end_seconds": 103.0,
+          "position": {
+            "x": 540,
+            "y": 1230
+          }
+        },
+        {
+          "asset_id": "section_3",
+          "start_seconds": 104.5,
+          "end_seconds": 120.0,
+          "position": {
+            "x": 140,
+            "y": 60
+          }
+        },
+        {
+          "asset_id": "schema_S3",
+          "start_seconds": 104.5,
+          "end_seconds": 133.0,
+          "position": {
+            "x": 540,
+            "y": 1230
+          }
+        },
+        {
+          "asset_id": "section_4",
+          "start_seconds": 135.0,
+          "end_seconds": 150.0,
+          "position": {
+            "x": 140,
+            "y": 60
+          }
+        },
+        {
+          "asset_id": "schema_S4",
+          "start_seconds": 135.0,
+          "end_seconds": 176.5,
+          "position": {
+            "x": 540,
+            "y": 1230
+          }
+        },
+        {
+          "asset_id": "title_end",
+          "start_seconds": 177.8,
+          "end_seconds": 182.57,
+          "position": {
+            "x": 540,
+            "y": 1600
+          }
+        }
+      ],
+      "subtitles": {
+        "enabled": true,
+        "style": "karaoke",
+        "source": "assets/captions.json",
+        "font": "Space Grotesk",
+        "color": "#F8FAFC",
+        "background": "#0F172AA8",
+        "position": "bottom-center",
+        "max_words_per_line": 4
+      },
+      "music": {
+        "path": "assets/music/bed.mp3",
+        "provider": "pixabay",
+        "loop": true,
+        "volume": 0.08,
+        "fade_in_seconds": 1.5,
+        "fade_out_start_seconds": 179,
+        "fade_out_seconds": 3.5,
+        "mix": "amix normalize=0 (voix \u00e0 plein niveau, musique basse)",
+        "notes": "Boucl\u00e9e (118s -> 182s), mix\u00e9e bas sous la voix en post-rendu ffmpeg."
+      },
+      "transitions": [
+        {
+          "type": "jump_cut",
+          "at_seconds": 0,
+          "duration_seconds": 0,
+          "notes": "95 jump-cuts implicites (silences resserr\u00e9s ~0.12s) r\u00e9partis sur toute la timeline."
+        },
+        {
+          "type": "pip_in",
+          "at_seconds": 15.0,
+          "duration_seconds": 0.5
+        },
+        {
+          "type": "pip_out",
+          "at_seconds": 31.5,
+          "duration_seconds": 0.5
+        },
+        {
+          "type": "pip_in",
+          "at_seconds": 62.5,
+          "duration_seconds": 0.5
+        },
+        {
+          "type": "pip_out",
+          "at_seconds": 103.0,
+          "duration_seconds": 0.5
+        },
+        {
+          "type": "pip_in",
+          "at_seconds": 104.0,
+          "duration_seconds": 0.5
+        },
+        {
+          "type": "pip_out",
+          "at_seconds": 133.0,
+          "duration_seconds": 0.5
+        },
+        {
+          "type": "pip_in",
+          "at_seconds": 134.5,
+          "duration_seconds": 0.5
+        },
+        {
+          "type": "pip_out",
+          "at_seconds": 176.5,
+          "duration_seconds": 0.5
+        }
+      ],
+      "metadata": {
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 30,
+        "jump_cut_method": "ffmpeg trim+concat de 96 keep-spans (image+son verrouill\u00e9s par segment); silences >=0.35s ramen\u00e9s \u00e0 ~0.12s",
+        "composition": "remotion-composer/src/LacherPrise.tsx",
+        "props": "artifacts/remotion_props.json",
+        "render_runtime_source": "edit_decisions.render_runtime carried from proposal (remotion), no silent swap"
+      }
+    }
+  },
+  "style_playbook": "flat-motion-graphics"
+}

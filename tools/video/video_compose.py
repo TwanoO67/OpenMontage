@@ -97,6 +97,47 @@ class VideoCompose(BaseTool):
             },
             "input_path": {"type": "string"},
             "output_path": {"type": "string"},
+            "frame_range": {
+                "type": "string",
+                "pattern": "^[0-9]+(-[0-9]+)?$",
+                "description": (
+                    "Render only this frame range (--frames), e.g. '0-2399'. Lets a "
+                    "long composition be rendered as several short processes that "
+                    "are then concatenated — the way to get a long render through "
+                    "on a memory-constrained machine."
+                ),
+            },
+            "muted": {
+                "type": "boolean",
+                "description": (
+                    "Render video without an audio track (--muted). Use with "
+                    "frame_range: mux the full audio once onto the concatenated "
+                    "video instead, which avoids codec padding at every chunk seam."
+                ),
+            },
+            "offthreadvideo_cache_bytes": {
+                "type": "integer",
+                "minimum": 1,
+                "description": (
+                    "Cap for Remotion's <OffthreadVideo> frame cache "
+                    "(--offthreadvideo-cache-size-in-bytes). Remotion defaults to "
+                    "HALF OF SYSTEM MEMORY, so on a machine running anything else "
+                    "the render gets OOM-killed with no output. Set 512-1024 MB "
+                    "for compositions fed by video sources."
+                ),
+            },
+            "render_timeout_seconds": {
+                "type": "integer",
+                "minimum": 1,
+                "default": 600,
+                "description": (
+                    "Wall-clock budget for the Remotion CLI subprocess. The 600 s "
+                    "default is far too short for long-form renders — a 1080p30 "
+                    "video of a few minutes built from video sources takes longer "
+                    "than that, and the render is killed with no output. Raise it "
+                    "for anything beyond a short clip."
+                ),
+            },
             "edit_decisions": {
                 "type": "object",
                 "description": "Full edit_decisions artifact (required for compose/render)",
@@ -1718,6 +1759,10 @@ class VideoCompose(BaseTool):
                 "edit_decisions": dict(edit_decisions, cuts=resolved_cuts),
                 "output_path": str(output_path),
             }
+            for k in ("render_timeout_seconds",
+                      "offthreadvideo_cache_bytes", "frame_range", "muted"):
+                if inputs.get(k):
+                    remotion_inputs[k] = inputs[k]
             if profile:
                 remotion_inputs["profile"] = profile
             # Forward the creator-facing render timeout through the high-level
@@ -2141,6 +2186,20 @@ class VideoCompose(BaseTool):
                 self._append_remotion_browser_executable(cmd, inputs)
             except ValueError as e:
                 return ToolResult(success=False, error=str(e))
+            # <OffthreadVideo> frame cache. Remotion's default is HALF OF SYSTEM
+            # MEMORY, which on a busy machine gets the render killed by the OS
+            # partway through with no output and no error of its own.
+            cache_bytes = inputs.get("offthreadvideo_cache_bytes")
+            if cache_bytes:
+                cmd.append(f"--offthreadvideo-cache-size-in-bytes={int(cache_bytes)}")
+
+            # Render only part of the timeline, so a long composition can be produced
+            # as several short-lived processes instead of one that the OS may kill.
+            frame_range = inputs.get("frame_range")
+            if frame_range:
+                cmd.extend(["--frames", str(frame_range)])
+            if inputs.get("muted"):
+                cmd.append("--muted")
 
             # Apply media profile dimensions
             if profile_name:
@@ -2177,6 +2236,11 @@ class VideoCompose(BaseTool):
             # local remotion binary via node_modules/.bin. Without this,
             # Windows npx cannot locate the CLI and returns "could not
             # determine executable to run".
+            # Long-form renders (several minutes of 1080p with video sources)
+            # routinely exceed any fixed budget, so the caller can raise it.
+            render_timeout_s = inputs.get("render_timeout_seconds")
+            if render_timeout_s:
+                subprocess_timeout = max(subprocess_timeout, int(render_timeout_s))
             self.run_command(cmd, timeout=subprocess_timeout, cwd=composer_dir)
         except subprocess.CalledProcessError as e:
             # run_command uses check=True + capture_output, so the useful

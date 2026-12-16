@@ -308,6 +308,14 @@ Cross-cutting skills that apply to all pipelines:
 | Taste Direction | `meta/taste-direction.md` | Convert a brief into taste dials, anti-patterns, and reference strategy for proposal/playbook/atelier work |
 | Bespoke Composition (Atelier) | `meta/bespoke-composition.md` | Hand-author a composition from scratch (hero work) — no stock scene-types; routes art-direction → motion principles → engine mechanics → atelier render |
 
+## Recipes (end-to-end reusable workflows)
+
+Recettes complètes documentant un pipeline de bout en bout pour un type de livrable précis.
+
+| Recipe | File | Purpose |
+|--------|------|---------|
+| Formation face cam | `recipes/formation-face-cam/SKILL.md` | Captation talking-head → formation verticale "TikTok": jump-cuts, karaoké, titres, schémas animés gated sur la voix (pipeline hybrid, Remotion). Scripts dans `recipes/formation-face-cam/scripts/`. Réf: `projects/lacher-prise-entreprise/`. |
+
 ## Style Playbooks
 
 Style playbooks (`styles/*.yaml`) define visual language, typography, motion, audio, and asset generation constraints. They are validated against `schemas/styles/playbook.schema.json`.
@@ -351,3 +359,6 @@ Claude Code accesses them via symlinks in `.claude/skills/`.
 | **Providers (video / image / TTS / music)** | `gemini-omni`, `minimax-h3`, `comfyui`, `dashscope`, `doubao-tts`, `azure-text-to-speech`, `lyria` | Local OpenMontage skill; see each skill's `SKILL.md` |
 | **Screen Capture** | `synthetic-screen-recording` (Remotion TerminalScene demos) | Local OpenMontage skill |
 | **Maintenance** | `provider-model-refresh`, `provider-refresh-oct23` (provider/model refresh procedures) | Local OpenMontage skill |
+| **Sport Stats** | `volley-match-stats` — per-player points won/lost per set & match from volleyball footage (last-touch rule, blocked attack = attacker's lost point), score rebuilt point by point from the serve chain and checked against official set scores; `scripts/stats.py` | Local OpenMontage skill (from project `sm3-asvs`) |
+| **Sport Highlights** | `volley-highlights` — find and frame-validate winning attacks/blocks/defenses in amateur volleyball phone footage (audio whistle/cheer index, 1 fps sheets, 10 fps net crops, side-switch & rotation checks), then cut a bar-synced Remotion hype clip (`SM3Hype`) | Local OpenMontage skill (from project `sm3-debut-saison`) |
+| **Inspiration / Reference** | `video-prompt-library` — searchable cache of ~720 community Claude Opus 5.5 video prompts (tools, inputs, duration, original prompt) via `scripts/vpl.py` | Local OpenMontage skill over `LeaddeOpenLab/awesome-opus-5-5-video-prompts` |

@@ -1,0 +1,19 @@
+{
+  "_comment": "EXEMPLE (projet lacher-prise). Copie-le dans projects/<PROJET>/artifacts/timeline.json et adapte: temps (via 05_find_triggers.py), titres, sections. 'kind' S1..S4 mappe aux composants Remotion src/components/schemas/. Les 'steps' sont en secondes LOCALES = (instant voix) - inSeconds.",
+  "schemas": [
+    {"kind": "S1", "inSeconds": 22.0, "outSeconds": 33.5, "steps": {"real": 1.6, "mental": 4.1, "punch": 7.8}},
+    {"kind": "S2", "inSeconds": 57.0, "outSeconds": 99.0, "steps": [1.25, 21.5, 27.55, 32.86, 35.11]},
+    {"kind": "S3", "inSeconds": 112.0, "outSeconds": 133.5, "steps": {"arrive": 1.2, "gate": 7.3, "douane": 13.0, "outputs": 16.5}},
+    {"kind": "S4", "inSeconds": 144.5, "outSeconds": 176.5, "steps": {"q": [1.0, 3.5, 12.2], "swap": 21.4}}
+  ],
+  "sections": [
+    {"text": "1 · Charge mentale", "inSeconds": 22.0, "outSeconds": 33.5},
+    {"text": "2 · Exemple", "inSeconds": 35.0, "outSeconds": 46.0},
+    {"text": "3 · Le filtre", "inSeconds": 112.0, "outSeconds": 126.0},
+    {"text": "4 · La méthode", "inSeconds": 144.5, "outSeconds": 158.0}
+  ],
+  "openTitle": "LE LÂCHER-PRISE\nen entreprise",
+  "openTitleOutSeconds": 3.4,
+  "endTitle": "Entraîne-toi 💪\nça devient automatique",
+  "endTitleInSeconds": 177.8
+}

@@ -1,0 +1,237 @@
+{
+  "version": "1.0",
+  "project_id": "philips-tas2000w-teardown",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "idea",
+      "category": "pipeline_selection",
+      "subject": "Pipeline pour un montage \u00e0 partir de 31 min de rushes GoPro d'un d\u00e9montage",
+      "options_considered": [
+        {
+          "option_id": "hybrid",
+          "label": "hybrid",
+          "score": 0.95,
+          "reason": "Footage source comme ancre + couche support l\u00e9g\u00e8re (cartons d'\u00e9tape, recadrages). Correspond exactement \u00e0 un montage footage-led avec overlays."
+        },
+        {
+          "option_id": "clip-factory",
+          "label": "clip-factory",
+          "score": 0.3,
+          "reason": "Con\u00e7u pour extraire N clips courts ind\u00e9pendants d'une source longue.",
+          "rejected_because": "L'utilisateur veut UNE vid\u00e9o, pas N clips sociaux."
+        },
+        {
+          "option_id": "documentary-montage",
+          "label": "documentary-montage",
+          "score": 0.15,
+          "reason": "Montage th\u00e9matique par r\u00e9cup\u00e9ration de footage externe (Pexels, Archive.org).",
+          "rejected_because": "Va chercher du stock externe ; ici toute la mati\u00e8re est fournie par l'utilisateur."
+        },
+        {
+          "option_id": "talking-head",
+          "label": "talking-head",
+          "score": 0.25,
+          "reason": "Vid\u00e9os port\u00e9es par un locuteur face cam\u00e9ra.",
+          "rejected_because": "Seules les 50 premi\u00e8res secondes sont du face cam\u00e9ra ; le reste est du d\u00e9montage aux mains."
+        }
+      ],
+      "selected": "hybrid",
+      "reason": "Le footage source est l'ancre et doit rester visuellement primaire ; les cartons d'\u00e9tape ne sont l\u00e0 que pour marquer les transitions, faute de plans de coupe.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "idea",
+      "category": "render_runtime_selection",
+      "subject": "Moteur de composition pour le rendu final",
+      "options_considered": [
+        {
+          "option_id": "remotion",
+          "label": "Remotion",
+          "score": 0.9,
+          "reason": "Disponible (Node 24, node_modules pr\u00e9sents). Compose le footage (<OffthreadVideo>) et les cartons React dans une seule passe ; la pile de composants existe d\u00e9j\u00e0 dans remotion-composer/."
+        },
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames",
+          "score": 0.5,
+          "reason": "Disponible et v\u00e9rifi\u00e9 (doctor OK, v0.8.40, Node 24, ffmpeg OK). Pertinent pour des cartons HTML/GSAP tr\u00e8s typographiques.",
+          "rejected_because": "Moins naturel pour du footage-led ; on perdrait la pile de composants React d\u00e9j\u00e0 pr\u00e9sente. Choix de l'utilisateur en connaissance de cause."
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg seul",
+          "score": 0.35,
+          "reason": "Toujours disponible, rendu le plus rapide.",
+          "rejected_because": "Aucune couche support possible : pas de cartons d'\u00e9tape, donc aucun marquage des 12 \u00e9tapes \u2014 ce qui est pr\u00e9cis\u00e9ment la demande."
+        }
+      ],
+      "selected": "remotion",
+      "reason": "Les deux runtimes disponibles ont \u00e9t\u00e9 pr\u00e9sent\u00e9s \u00e0 l'utilisateur avec leurs compromis ; il a explicitement choisi Remotion. C'est aussi le choix qui compose footage + cartons en une passe.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "idea",
+      "category": "music_source",
+      "subject": "Musique de fond",
+      "options_considered": [
+        {
+          "option_id": "none",
+          "label": "Aucune musique, son direct seul",
+          "score": 0.85,
+          "reason": "Sur un d\u00e9montage, les bruits de clips et de vis font partie de l'information. L'audio GoPro est d\u00e9j\u00e0 r\u00e9verb\u00e9rant : une nappe musicale masquerait la voix."
+        },
+        {
+          "option_id": "generated",
+          "label": "Musique g\u00e9n\u00e9r\u00e9e (ElevenLabs / Suno)",
+          "score": 0.4,
+          "reason": "Les deux providers sont configur\u00e9s dans la registry.",
+          "rejected_because": "Non retenu par l'utilisateur. Note : sur le projet lacher-prise-entreprise, ElevenLabs et Suno avaient renvoy\u00e9 401 malgr\u00e9 status=available."
+        },
+        {
+          "option_id": "library",
+          "label": "Piste fournie par l'utilisateur",
+          "score": 0.5,
+          "reason": "D\u00e9p\u00f4t dans music_library/.",
+          "rejected_because": "music_library/ n'existe pas sur la machine et l'utilisateur n'a pas fourni de piste."
+        }
+      ],
+      "selected": "none",
+      "reason": "Choix explicite de l'utilisateur, coh\u00e9rent avec le genre : le son direct porte l'information.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "idea",
+      "category": "concept_selection",
+      "subject": "Dur\u00e9e cible et traitement de la narration",
+      "options_considered": [
+        {
+          "option_id": "guide7",
+          "label": "Guide ~7 min, narration conserv\u00e9e",
+          "score": 0.9,
+          "reason": "Garde les 12 \u00e9tapes et les conseils concrets ; coupe les silences et les plages sans progr\u00e8s. Le plus utile \u00e0 qui veut r\u00e9parer la sienne."
+        },
+        {
+          "option_id": "condense4",
+          "label": "Condens\u00e9 ~4 min",
+          "score": 0.6,
+          "reason": "Une phrase-cl\u00e9 par \u00e9tape.",
+          "rejected_because": "Perd les conseils pratiques (par quel c\u00f4t\u00e9 attaquer, o\u00f9 sont les clips) qui font la valeur du contenu."
+        },
+        {
+          "option_id": "silent",
+          "label": "Montage muet ~2:30",
+          "score": 0.4,
+          "reason": "Musique + cartons, images acc\u00e9l\u00e9r\u00e9es.",
+          "rejected_because": "Supprime toute l'expertise verbalis\u00e9e."
+        },
+        {
+          "option_id": "long12",
+          "label": "Long ~12 min",
+          "score": 0.5,
+          "reason": "Coupe des silences seulement.",
+          "rejected_because": "Conserve ~5 min de blocage sans progr\u00e8s (\u00e9tape 7), contraire \u00e0 la demande de raccourcir."
+        }
+      ],
+      "selected": "guide7",
+      "reason": "Choix explicite de l'utilisateur. 29 plans retenus sur 1896,7 s de rushes, soit 403,8 s de footage + 28,2 s de cartons \u2248 7 min 58.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.85
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "scene_plan",
+      "category": "playbook_selection",
+      "subject": "Traitement du cadrage face au plan large fixe unique",
+      "options_considered": [
+        {
+          "option_id": "per_span",
+          "label": "Recadrage num\u00e9rique choisi plan par plan (5 cadrages)",
+          "score": 0.9,
+          "reason": "L'action alterne entre le plan de travail (bas du cadre) et les objets tenus en l'air (haut du cadre). Un cadrage a \u00e9t\u00e9 assign\u00e9 \u00e0 chacun des 29 plans apr\u00e8s inspection d'une frame par plan."
+        },
+        {
+          "option_id": "single_crop",
+          "label": "Un recadrage fixe unique pour tout",
+          "score": 0.3,
+          "reason": "Simple, z\u00e9ro risque.",
+          "rejected_because": "Test\u00e9 et rejet\u00e9 : aucun cadrage unique ne couvre \u00e0 la fois les manipulations sur le bureau et les pi\u00e8ces montr\u00e9es en l'air \u2014 v\u00e9rification visuelle \u00e0 l'appui."
+        },
+        {
+          "option_id": "no_crop",
+          "label": "Aucun recadrage, plan large d'origine partout",
+          "score": 0.45,
+          "reason": "Fid\u00e8le au tournage.",
+          "rejected_because": "Le sujet occupe moins d'un tiers du cadre ; la bouteille et le mug mangent le reste. Les pi\u00e8ces d\u00e9mont\u00e9es deviennent illisibles."
+        }
+      ],
+      "selected": "per_span",
+      "reason": "Cadrage assign\u00e9 par plan apr\u00e8s contr\u00f4le visuel de 29 frames, puis re-contr\u00f4le des 29 recadrages appliqu\u00e9s.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.8
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "edit",
+      "category": "fallback_decision",
+      "subject": "Piste audio du rendu Remotion",
+      "options_considered": [
+        {
+          "option_id": "separate_audio",
+          "label": "Piste audio continue construite en ffmpeg, pass\u00e9e en audio.narration.src",
+          "score": 0.9,
+          "reason": "VideoScene dans Explainer.tsx rend OffthreadVideo avec l'attribut `muted` cod\u00e9 en dur : le son des plans vid\u00e9o est supprim\u00e9. La seule voie audio est audio.narration.src."
+        },
+        {
+          "option_id": "video_audio",
+          "label": "Compter sur le son des plans vid\u00e9o",
+          "score": 0.0,
+          "reason": "Voie naturelle.",
+          "rejected_because": "Impossible : `muted` est cod\u00e9 en dur dans VideoScene (remotion-composer/src/Explainer.tsx). Le rendu serait muet."
+        }
+      ],
+      "selected": "separate_audio",
+      "reason": "La piste audio est construite en ffmpeg avec exactement les m\u00eames dur\u00e9es de plans, plus des silences aux emplacements des cartons \u2014 la timeline audio est donc identique \u00e0 la timeline vid\u00e9o au centi\u00e8me de seconde.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-007",
+      "stage": "edit",
+      "category": "fallback_decision",
+      "subject": "M\u00e9thode de jump-cut sur une source 59,94 fps",
+      "options_considered": [
+        {
+          "option_id": "trim_concat",
+          "label": "Extraction par plan puis concat (trim + concat)",
+          "score": 1.0,
+          "reason": "Chaque plan est encod\u00e9 s\u00e9par\u00e9ment avec -ss/-t puis assembl\u00e9 ; la somme des dur\u00e9es est pr\u00e9serv\u00e9e exactement."
+        },
+        {
+          "option_id": "select_setpts",
+          "label": "Filtre select + setpts=N/FRAME_RATE/TB",
+          "score": 0.0,
+          "reason": "Approche courante.",
+          "rejected_because": "Renum\u00e9rote les frames au framerate SOURCE : sur une source haute-fps, l'image est comprim\u00e9e pendant que l'audio garde sa longueur r\u00e9elle \u2192 d\u00e9synchronisation. Bug d\u00e9j\u00e0 rencontr\u00e9 sur le projet lacher-prise-entreprise."
+        }
+      ],
+      "selected": "trim_concat",
+      "reason": "Seule m\u00e9thode s\u00fbre sur une source 59,94 fps ramen\u00e9e \u00e0 30 fps.",
+      "user_visible": false,
+      "user_approved": false,
+      "confidence": 1.0
+    }
+  ]
+}

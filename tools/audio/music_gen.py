@@ -148,7 +148,9 @@ class MusicGen(BaseTool):
                 ),
             )
 
-        url = "https://api.elevenlabs.io/v1/music"
+        # Data-residency keys (e.g. EU) must call their regional stack.
+        base = os.environ.get("ELEVENLABS_API_BASE", "https://api.elevenlabs.io").rstrip("/")
+        url = f"{base}/v1/music"
 
         headers = {
             "xi-api-key": api_key,

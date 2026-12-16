@@ -1,0 +1,456 @@
+{
+  "version": "1.0",
+  "project_id": "philips-tas2000w-teardown",
+  "pipeline_type": "hybrid",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-09-16T08:01:10.106814+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "render_runtime": "remotion",
+      "renderer_family": "explainer-teacher",
+      "cuts": [
+        {
+          "id": "cut-ch00-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch00_00.mp4",
+          "in_seconds": 3.0,
+          "out_seconds": 19.6,
+          "layer": "primary",
+          "reason": "Intro \u2014 plan 1/2 ; source sources/GX010030.MP4 @ 2.0s ; plan large d'origine, sans recadrage"
+        },
+        {
+          "id": "cut-ch00-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch00_01.mp4",
+          "in_seconds": 19.6,
+          "out_seconds": 48.9,
+          "layer": "primary",
+          "reason": "Intro \u2014 plan 2/2 ; source sources/GX010030.MP4 @ 20.2s ; plan large d'origine, sans recadrage"
+        },
+        {
+          "id": "cut-ch01-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch01_00.mp4",
+          "in_seconds": 50.5,
+          "out_seconds": 58.2,
+          "layer": "primary",
+          "reason": "1 \u2014 Par o\u00f9 ouvrir la coque \u2014 plan 1/2 ; source sources/GX010030.MP4 @ 50.8s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch01-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch01_01.mp4",
+          "in_seconds": 58.2,
+          "out_seconds": 77.3,
+          "layer": "primary",
+          "reason": "1 \u2014 Par o\u00f9 ouvrir la coque \u2014 plan 2/2 ; source sources/GX010030.MP4 @ 152.4s ; recadrage gauche plan de travail"
+        },
+        {
+          "id": "cut-ch02-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch02_00.mp4",
+          "in_seconds": 78.9,
+          "out_seconds": 104.7,
+          "layer": "primary",
+          "reason": "2 \u2014 8 clips par c\u00f4t\u00e9 \u2014 plan 1/1 ; source sources/GX010030.MP4 @ 250.8s ; recadrage gauche plan de travail"
+        },
+        {
+          "id": "cut-ch03-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch03_00.mp4",
+          "in_seconds": 106.3,
+          "out_seconds": 130.3,
+          "layer": "primary",
+          "reason": "3 \u2014 Le radiateur passif casse \u2014 plan 1/2 ; source sources/GX010030.MP4 @ 317.0s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch03-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch03_01.mp4",
+          "in_seconds": 130.3,
+          "out_seconds": 145.0,
+          "layer": "primary",
+          "reason": "3 \u2014 Le radiateur passif casse \u2014 plan 2/2 ; source sources/GX010030.MP4 @ 359.8s ; recadrage haut (objet tenu en l'air)"
+        },
+        {
+          "id": "cut-ch04-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch04_00.mp4",
+          "in_seconds": 146.6,
+          "out_seconds": 158.1,
+          "layer": "primary",
+          "reason": "4 \u2014 Zone LED : vis, nappe, batterie \u2014 plan 1/3 ; source sources/GX010030.MP4 @ 374.5s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch04-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch04_01.mp4",
+          "in_seconds": 158.1,
+          "out_seconds": 185.7,
+          "layer": "primary",
+          "reason": "4 \u2014 Zone LED : vis, nappe, batterie \u2014 plan 2/3 ; source sources/GX010030.MP4 @ 452.0s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch04-02",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch04_02.mp4",
+          "in_seconds": 185.7,
+          "out_seconds": 196.9,
+          "layer": "primary",
+          "reason": "4 \u2014 Zone LED : vis, nappe, batterie \u2014 plan 3/3 ; source sources/GX010030.MP4 @ 503.8s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch05-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch05_00.mp4",
+          "in_seconds": 198.5,
+          "out_seconds": 211.7,
+          "layer": "primary",
+          "reason": "5 \u2014 Autre c\u00f4t\u00e9 : l'eau sort \u2014 plan 1/2 ; source sources/GX010030.MP4 @ 558.8s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch05-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch05_01.mp4",
+          "in_seconds": 211.7,
+          "out_seconds": 232.5,
+          "layer": "primary",
+          "reason": "5 \u2014 Autre c\u00f4t\u00e9 : l'eau sort \u2014 plan 2/2 ; source sources/GX010030.MP4 @ 651.8s ; recadrage droite plan de travail"
+        },
+        {
+          "id": "cut-ch06-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch06_00.mp4",
+          "in_seconds": 234.1,
+          "out_seconds": 241.9,
+          "layer": "primary",
+          "reason": "6 \u2014 \u00c7a gr\u00e9sille, l'eau est sur les circuits \u2014 plan 1/2 ; source sources/GX010030.MP4 @ 675.8s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch06-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch06_01.mp4",
+          "in_seconds": 241.9,
+          "out_seconds": 255.1,
+          "layer": "primary",
+          "reason": "6 \u2014 \u00c7a gr\u00e9sille, l'eau est sur les circuits \u2014 plan 2/2 ; source sources/GX020030.MP4 @ 5.1s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch07-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch07_00.mp4",
+          "in_seconds": 256.7,
+          "out_seconds": 271.5,
+          "layer": "primary",
+          "reason": "7 \u2014 Blocage : tout est monobloc et coll\u00e9 \u2014 plan 1/3 ; source sources/GX020030.MP4 @ 202.1s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch07-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch07_01.mp4",
+          "in_seconds": 271.5,
+          "out_seconds": 280.3,
+          "layer": "primary",
+          "reason": "7 \u2014 Blocage : tout est monobloc et coll\u00e9 \u2014 plan 2/3 ; source sources/GX020030.MP4 @ 237.1s ; recadrage droite plan de travail"
+        },
+        {
+          "id": "cut-ch07-02",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch07_02.mp4",
+          "in_seconds": 280.3,
+          "out_seconds": 290.1,
+          "layer": "primary",
+          "reason": "7 \u2014 Blocage : tout est monobloc et coll\u00e9 \u2014 plan 3/3 ; source sources/GX020030.MP4 @ 427.1s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch08-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch08_00.mp4",
+          "in_seconds": 291.7,
+          "out_seconds": 305.5,
+          "layer": "primary",
+          "reason": "8 \u2014 Renoncer au remontage \u2014 plan 1/2 ; source sources/GX020030.MP4 @ 499.1s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch08-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch08_01.mp4",
+          "in_seconds": 305.5,
+          "out_seconds": 314.3,
+          "layer": "primary",
+          "reason": "8 \u2014 Renoncer au remontage \u2014 plan 2/2 ; source sources/GX020030.MP4 @ 515.1s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch09-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch09_00.mp4",
+          "in_seconds": 315.9,
+          "out_seconds": 332.1,
+          "layer": "primary",
+          "reason": "9 \u2014 La housse tissu se s\u00e9pare \u2014 plan 1/3 ; source sources/GX020030.MP4 @ 633.1s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch09-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch09_01.mp4",
+          "in_seconds": 332.1,
+          "out_seconds": 343.3,
+          "layer": "primary",
+          "reason": "9 \u2014 La housse tissu se s\u00e9pare \u2014 plan 2/3 ; source sources/GX020030.MP4 @ 681.1s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch09-02",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch09_02.mp4",
+          "in_seconds": 343.3,
+          "out_seconds": 352.1,
+          "layer": "primary",
+          "reason": "9 \u2014 La housse tissu se s\u00e9pare \u2014 plan 3/3 ; source sources/GX020030.MP4 @ 702.1s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch10-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch10_00.mp4",
+          "in_seconds": 353.7,
+          "out_seconds": 382.5,
+          "layer": "primary",
+          "reason": "10 \u2014 Tout d\u00e9clipser, puis annoter \u2014 plan 1/2 ; source sources/GX030030.MP4 @ 55.4s ; plan large d'origine, sans recadrage"
+        },
+        {
+          "id": "cut-ch10-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch10_01.mp4",
+          "in_seconds": 382.5,
+          "out_seconds": 388.3,
+          "layer": "primary",
+          "reason": "10 \u2014 Tout d\u00e9clipser, puis annoter \u2014 plan 2/2 ; source sources/GX030030.MP4 @ 96.4s ; plan large d'origine, sans recadrage"
+        },
+        {
+          "id": "cut-ch11-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch11_00.mp4",
+          "in_seconds": 389.9,
+          "out_seconds": 409.7,
+          "layer": "primary",
+          "reason": "11 \u2014 Vis tri\u00e9es, haut-parleur 4 \u03a9 / 10 W \u2014 plan 1/2 ; source sources/GX030030.MP4 @ 137.4s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch11-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch11_01.mp4",
+          "in_seconds": 409.7,
+          "out_seconds": 420.5,
+          "layer": "primary",
+          "reason": "11 \u2014 Vis tri\u00e9es, haut-parleur 4 \u03a9 / 10 W \u2014 plan 2/2 ; source sources/GX030030.MP4 @ 245.4s ; recadrage droite plan de travail"
+        },
+        {
+          "id": "cut-ch12-00",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch12_00.mp4",
+          "in_seconds": 422.1,
+          "out_seconds": 446.3,
+          "layer": "primary",
+          "reason": "12 \u2014 Le verdict : coll\u00e9 de l'int\u00e9rieur \u2014 plan 1/3 ; source sources/GX030030.MP4 @ 264.4s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch12-01",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch12_01.mp4",
+          "in_seconds": 446.3,
+          "out_seconds": 461.1,
+          "layer": "primary",
+          "reason": "12 \u2014 Le verdict : coll\u00e9 de l'int\u00e9rieur \u2014 plan 2/3 ; source sources/GX030030.MP4 @ 398.4s ; recadrage centre plan de travail"
+        },
+        {
+          "id": "cut-ch12-02",
+          "source": "projects/philips-tas2000w-teardown/assets/video/spans/ch12_02.mp4",
+          "in_seconds": 461.1,
+          "out_seconds": 471.9,
+          "layer": "primary",
+          "reason": "12 \u2014 Le verdict : coll\u00e9 de l'int\u00e9rieur \u2014 plan 3/3 ; source sources/GX030030.MP4 @ 451.4s ; recadrage centre plan de travail"
+        }
+      ],
+      "overlays": [
+        {
+          "asset_id": "card_hero",
+          "start_seconds": 0.0,
+          "end_seconds": 3.0,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 48.9,
+          "end_seconds": 50.5,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 77.3,
+          "end_seconds": 78.9,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 104.7,
+          "end_seconds": 106.3,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 145.0,
+          "end_seconds": 146.6,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 196.9,
+          "end_seconds": 198.5,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 232.5,
+          "end_seconds": 234.1,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 255.1,
+          "end_seconds": 256.7,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 290.1,
+          "end_seconds": 291.7,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 314.3,
+          "end_seconds": 315.9,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 352.1,
+          "end_seconds": 353.7,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 388.3,
+          "end_seconds": 389.9,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_step",
+          "start_seconds": 420.5,
+          "end_seconds": 422.1,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "asset_id": "card_hero",
+          "start_seconds": 471.9,
+          "end_seconds": 477.9,
+          "position": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "type": "jump_cut",
+          "at_seconds": 0,
+          "duration_seconds": 0,
+          "notes": "29 plans assembl\u00e9s bord \u00e0 bord (trim+concat). Les 14 cartons plein \u00e9cran s\u00e9parent les \u00e9tapes ; aucun fondu entre plans."
+        }
+      ],
+      "audio": {
+        "narration": {
+          "src": "projects/philips-tas2000w-teardown/assets/audio/timeline.wav",
+          "volume": 1.0
+        }
+      },
+      "music": {
+        "enabled": false
+      },
+      "subtitles": {
+        "enabled": false,
+        "source": "projects/philips-tas2000w-teardown/renders/final.srt"
+      },
+      "metadata": {
+        "playbook": "flat-motion-graphics",
+        "composition": "remotion-composer/src/Explainer.tsx",
+        "props": "projects/philips-tas2000w-teardown/artifacts/remotion_props.json",
+        "anchor_cut_notes": "Montage verrouill\u00e9 sur le footage : 29 plans issus des 3 rushes, resserr\u00e9s par trim+concat (jamais select+setpts \u2014 source 59,94 fps). Les cartons n'arrivent qu'ensuite, ENTRE les plans, jamais par-dessus.",
+        "layer_order": [
+          "footage source",
+          "cartons d'\u00e9tape plein \u00e9cran"
+        ],
+        "overlay_windows": "aucune fen\u00eatre d'overlay sur le footage \u2014 densit\u00e9 d'overlay simultan\u00e9 = 0",
+        "variant_edit_rules": "Livrable unique 16:9 1920x1080 30 fps. Pas de variante verticale : le plan large d'origine ne survit pas au recadrage 9:16.",
+        "subtitles_note": "Choix utilisateur : .srt livr\u00e9 \u00e0 part, non br\u00fbl\u00e9.",
+        "audio_note": "VideoScene (Explainer.tsx) rend OffthreadVideo avec `muted` cod\u00e9 en dur \u2014 Remotion supprime le son des plans. La piste audio est donc construite s\u00e9par\u00e9ment en ffmpeg avec exactement les m\u00eames dur\u00e9es plus des silences aux cartons.",
+        "render_runtime_source": "edit_decisions.render_runtime repris de proposal_packet.production_plan.render_runtime (remotion) \u2014 aucun swap",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "total_duration_seconds": 477.9,
+        "source_duration_seconds": 1896.72,
+        "compression_ratio": 3.97,
+        "playbook_note": "clean-professional (fond blanc) a \u00e9t\u00e9 test\u00e9 et rejet\u00e9 : 12 cartons blancs pleine page entre des plans vid\u00e9o produisent un effet stroboscopique, et HeroTitle est cod\u00e9 en dur pour un fond sombre (texte cyan/blanc) donc illisible sur blanc. flat-motion-graphics (#0F172A) correspond aussi au fond de VideoScene."
+      }
+    }
+  },
+  "style_playbook": "flat-motion-graphics",
+  "cost_snapshot": {
+    "spent_usd": 0.0,
+    "currency": "USD"
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "version": "1.0",
+  "project_id": "lacher-prise-entreprise",
+  "pipeline_type": "hybrid",
+  "stage": "assets",
+  "status": "completed",
+  "timestamp": "2026-06-23T11:14:58.725460+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "asset_manifest": {
+      "version": "1.0",
+      "assets": [
+        {
+          "id": "src_video",
+          "type": "video",
+          "path": "assets/video/source.mp4",
+          "source_tool": "provided",
+          "scene_id": "all",
+          "subtype": "source_footage",
+          "provider": "user",
+          "duration_seconds": 228.79,
+          "resolution": "594x848",
+          "format": "mp4",
+          "generation_summary": "Captation originale de Lucas (talking head, FR, 9:16)."
+        },
+        {
+          "id": "tight_video",
+          "type": "video",
+          "path": "assets/video/lucas_tight.mp4",
+          "source_tool": "ffmpeg (select/aselect jump-cut)",
+          "scene_id": "all",
+          "subtype": "anchor_cut",
+          "provider": "local",
+          "duration_seconds": 181.99,
+          "resolution": "608x864",
+          "format": "mp4",
+          "generation_summary": "Source resserr\u00e9e: 95 silences >=0.35s ramen\u00e9s \u00e0 ~0.12s (jump-cuts), 120->30fps. 3:49 -> 3:02, aucune phrase coup\u00e9e."
+        },
+        {
+          "id": "captions",
+          "type": "subtitle",
+          "path": "assets/captions.json",
+          "source_tool": "faster-whisper (small) + remap timeline",
+          "scene_id": "all",
+          "subtype": "karaoke_word_level",
+          "provider": "local",
+          "generation_summary": "740 mots horodat\u00e9s, remapp\u00e9s sur la timeline condens\u00e9e, rendus en karaok\u00e9 mot-\u00e0-mot dans Remotion."
+        },
+        {
+          "id": "schema_S1",
+          "type": "diagram",
+          "path": "remotion-composer/src/components/schemas/ChargeBalance.tsx",
+          "source_tool": "remotion (composant React custom)",
+          "scene_id": "sc2",
+          "subtype": "animated_overlay",
+          "provider": "local",
+          "generation_summary": "Charge r\u00e9elle vs charge mentale \u2014 balance anim\u00e9e."
+        },
+        {
+          "id": "schema_S2",
+          "type": "diagram",
+          "path": "remotion-composer/src/components/schemas/ViciousCycle.tsx",
+          "source_tool": "remotion (composant React custom)",
+          "scene_id": "sc4",
+          "subtype": "animated_overlay",
+          "provider": "local",
+          "generation_summary": "Cercle vicieux \u2014 boucle \u00e0 4 n\u0153uds + fl\u00e8che de retour."
+        },
+        {
+          "id": "schema_S3",
+          "type": "diagram",
+          "path": "remotion-composer/src/components/schemas/ThoughtFilter.tsx",
+          "source_tool": "remotion (composant React custom)",
+          "scene_id": "sc5",
+          "subtype": "animated_overlay",
+          "provider": "local",
+          "generation_summary": "Le filtre / agent de douane \u2014 tri d'une pens\u00e9e."
+        },
+        {
+          "id": "schema_S4",
+          "type": "diagram",
+          "path": "remotion-composer/src/components/schemas/MethodSteps.tsx",
+          "source_tool": "remotion (composant React custom)",
+          "scene_id": "sc6",
+          "subtype": "animated_overlay",
+          "provider": "local",
+          "generation_summary": "M\u00e9thode 3 questions + swap pens\u00e9e alternative."
+        },
+        {
+          "id": "music_bed",
+          "type": "music",
+          "path": "assets/music/bed.mp3",
+          "source_tool": "pixabay_music",
+          "scene_id": "all",
+          "subtype": "background_bed",
+          "provider": "pixabay",
+          "duration_seconds": 118.22,
+          "format": "mp3",
+          "cost_usd": 0.0,
+          "license": "Pixabay Content License (free, no attribution required)",
+          "generation_summary": "\u00ab Calm Piano \u00bb par alex-morgan. Substitution: ElevenLabs Music et Suno ont \u00e9chou\u00e9 (401 Unauthorized) -> royalty-free Pixabay. Sera boucl\u00e9e \u00e0 ~182s et mix\u00e9e bas (-18 LUFS approx) sous la voix, avec fondu de sortie."
+        }
+      ],
+      "total_cost_usd": 0.0,
+      "metadata": {
+        "source_vs_generated_map": {
+          "source_derived": [
+            "src_video",
+            "tight_video",
+            "captions"
+          ],
+          "generated_local": [
+            "schema_S1",
+            "schema_S2",
+            "schema_S3",
+            "schema_S4"
+          ],
+          "royalty_free": [
+            "music_bed"
+          ]
+        },
+        "render_runtime": "remotion",
+        "note": "Tous les visuels de support sont rendus en composant Remotion (composition LacherPrise). Aucun co\u00fbt API (g\u00e9n\u00e9ration musicale \u00e9chou\u00e9e -> royalty-free gratuit)."
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "lacher-prise-entreprise",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "idea",
+          "category": "pipeline_selection",
+          "subject": "Pipeline pour montage \u00e0 partir de footage source + visuels de support",
+          "options_considered": [
+            {
+              "option_id": "hybrid",
+              "label": "hybrid",
+              "score": 1.0,
+              "reason": "Footage source comme socle + titres/sch\u00e9mas/sous-titres en support : cas d'usage exact, stabilit\u00e9 production."
+            },
+            {
+              "option_id": "talking-head",
+              "label": "talking-head",
+              "score": 0.7,
+              "reason": "Footage-led speaker correct mais beta et moins outill\u00e9 pour overlays riches.",
+              "rejected_because": "Beta; hybrid couvre mieux les couches de support."
+            },
+            {
+              "option_id": "clip-factory",
+              "label": "clip-factory",
+              "score": 0.3,
+              "reason": "Pour produire de nombreux clips depuis une source longue.",
+              "rejected_because": "On veut une vid\u00e9o unique de formation, pas un lot de clips."
+            }
+          ],
+          "selected": "hybrid",
+          "reason": "Vid\u00e9o bas\u00e9e sur du footage r\u00e9el (Lucas face cam\u00e9ra) enrichie de titres et sch\u00e9mas aux moments cl\u00e9s."
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "idea",
+          "category": "render_runtime_selection",
+          "subject": "Moteur de composition pour footage + overlays React",
+          "options_considered": [
+            {
+              "option_id": "remotion",
+              "label": "Remotion",
+              "score": 1.0,
+              "reason": "Composite la vraie vid\u00e9o (<OffthreadVideo>) + overlays React (titres, sch\u00e9mas, sous-titres karaok\u00e9) en une passe. Disponible sur la machine."
+            },
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames",
+              "score": 0.0,
+              "reason": "Alternative HTML/GSAP pour overlays kin\u00e9tiques.",
+              "rejected_because": "Non disponible sur la machine (hyperframes: false, ffmpeg non r\u00e9solu c\u00f4t\u00e9 hyperframes au preflight)."
+            },
+            {
+              "option_id": "ffmpeg",
+              "label": "FFmpeg seul",
+              "score": 0.4,
+              "reason": "Suffit pour couper/condenser le footage et burn-in basique.",
+              "rejected_because": "Ne permet pas les titres anim\u00e9s et sch\u00e9mas riches exig\u00e9s par le brief; utilis\u00e9 en compl\u00e9ment pour la d\u00e9coupe source uniquement."
+            }
+          ],
+          "selected": "remotion",
+          "reason": "Seul runtime disponible capable de composer footage + overlays anim\u00e9s en une passe; ffmpeg utilis\u00e9 en amont pour la d\u00e9coupe. HyperFrames explicitement pr\u00e9sent\u00e9 \u00e0 l'utilisateur et rejet\u00e9 car non install\u00e9."
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "idea",
+          "category": "concept_selection",
+          "subject": "Direction visuelle du montage",
+          "options_considered": [
+            {
+              "option_id": "punch-schemas",
+              "label": "Punch & Sch\u00e9mas",
+              "score": 1.0,
+              "reason": "Le plus align\u00e9 avec le brief 'dynamique TikTok' : karaok\u00e9, titres punchy, sch\u00e9mas en overlay, jump-cuts."
+            },
+            {
+              "option_id": "plein-ecran",
+              "label": "Plein \u00e9cran p\u00e9dagogique",
+              "score": 0.7,
+              "reason": "Sch\u00e9mas plus lisibles mais rythme moins TikTok.",
+              "rejected_because": "Utilisateur a choisi Punch & Sch\u00e9mas."
+            },
+            {
+              "option_id": "minimal",
+              "label": "Minimal classe",
+              "score": 0.5,
+              "reason": "Premium mais peu dynamique.",
+              "rejected_because": "Trop sobre pour le brief TikTok."
+            }
+          ],
+          "selected": "punch-schemas",
+          "reason": "Choisi par l'utilisateur."
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "idea",
+          "category": "music_source",
+          "subject": "Source de la musique de fond",
+          "options_considered": [
+            {
+              "option_id": "generate",
+              "label": "G\u00e9n\u00e9ration API",
+              "score": 1.0,
+              "reason": "Aucune track en music_library/; g\u00e9n\u00e9ration d'une nappe douce motivante."
+            },
+            {
+              "option_id": "none",
+              "label": "Sans musique",
+              "score": 0.5,
+              "reason": "Gratuit mais moins immersif.",
+              "rejected_because": "Utilisateur veut de la musique."
+            },
+            {
+              "option_id": "user-provided",
+              "label": "Fournie par l'utilisateur",
+              "score": 0.4,
+              "reason": "Aucun fichier fourni.",
+              "rejected_because": "Utilisateur a choisi la g\u00e9n\u00e9ration."
+            }
+          ],
+          "selected": "generate",
+          "reason": "Choisi par l'utilisateur; provider (ElevenLabs/Suno) confirm\u00e9 au stage assets."
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "idea",
+          "category": "motion_commitment",
+          "subject": "Atteindre la cible 3:00 depuis une source de 3:49",
+          "options_considered": [
+            {
+              "option_id": "trim-fillers",
+              "label": "Couper respirations/r\u00e9p\u00e9titions",
+              "score": 1.0,
+              "reason": "Condense \u00e0 ~3:00 par jump-cuts, renforce le dynamisme, garde tout le contenu."
+            },
+            {
+              "option_id": "speedup",
+              "label": "Speed-up global l\u00e9ger",
+              "score": 0.6,
+              "reason": "Garde l'int\u00e9gralit\u00e9 mais alt\u00e8re l\u00e9g\u00e8rement la voix.",
+              "rejected_because": "Utilisateur a choisi la coupe des respirations."
+            },
+            {
+              "option_id": "keep-full",
+              "label": "Garder 3:49",
+              "score": 0.4,
+              "reason": "Aucun travail de coupe.",
+              "rejected_because": "Cible demand\u00e9e = 3:00."
+            }
+          ],
+          "selected": "trim-fillers",
+          "reason": "Choisi par l'utilisateur."
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "assets",
+          "category": "fallback_decision",
+          "subject": "Source musicale apr\u00e8s \u00e9chec des g\u00e9n\u00e9rateurs",
+          "options_considered": [
+            {
+              "option_id": "elevenlabs",
+              "label": "ElevenLabs Music",
+              "score": 0.0,
+              "reason": "Provider choisi initialement.",
+              "rejected_because": "401 Unauthorized \u2014 cl\u00e9 sans acc\u00e8s \u00e0 l'API Music."
+            },
+            {
+              "option_id": "suno",
+              "label": "Suno",
+              "score": 0.0,
+              "reason": "Alternative valid\u00e9e par l'utilisateur.",
+              "rejected_because": "401 Unauthorized \u2014 cl\u00e9 invalide."
+            },
+            {
+              "option_id": "pixabay",
+              "label": "Pixabay royalty-free",
+              "score": 0.9,
+              "reason": "Configur\u00e9, gratuit, licence propre, renvoie une track calme adapt\u00e9e."
+            },
+            {
+              "option_id": "none",
+              "label": "Sans musique",
+              "score": 0.4,
+              "reason": "Repli s\u00fbr.",
+              "rejected_because": "L'utilisateur veut de la musique; une source gratuite fonctionne."
+            }
+          ],
+          "selected": "pixabay",
+          "reason": "Les deux g\u00e9n\u00e9rateurs API \u00e9chouent (401). Pixabay royalty-free livre une nappe calme ('Calm Piano', licence Pixabay gratuite). Substitution consign\u00e9e et signal\u00e9e \u00e0 l'utilisateur."
+        }
+      ]
+    }
+  },
+  "style_playbook": "flat-motion-graphics",
+  "metadata": {
+    "note": "Anchor cut, captions, 4 sch\u00e9mas Remotion, musique Pixabay."
+  }
+}

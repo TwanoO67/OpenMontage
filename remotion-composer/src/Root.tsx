@@ -16,6 +16,12 @@ import { ProductReveal, ProductRevealProps } from "./components/ProductReveal";
 import { CaptionOverlay, WordCaption } from "./components/CaptionOverlay";
 import { CollageBurst, CollageBurstProps } from "./CollageBurst";
 import { LyricOverlay, LyricOverlayProps, calculateLyricOverlayMetadata } from "./LyricOverlay";
+import {
+  LacherPrise,
+  LacherPriseProps,
+  calculateLacherPriseMetadata,
+} from "./LacherPrise";
+import { SM3Hype, SM3HypeProps, calculateSM3HypeMetadata } from "./SM3Hype";
 
 // ---------------------------------------------------------------------------
 // Theme System — prevents every video from looking like dark fintech
@@ -150,6 +156,39 @@ export const Root: React.FC = () => {
           audio: {},
         }}
         calculateMetadata={calculateMetadata}
+      />
+      <Composition
+        id="SM3Hype"
+        component={SM3Hype}
+        durationInFrames={30 * 80}
+        fps={30}
+        width={1920}
+        height={1080}
+        defaultProps={
+          { clips: [], titles: [], music: [], totalSeconds: 80 } as SM3HypeProps
+        }
+        calculateMetadata={calculateSM3HypeMetadata}
+      />
+      <Composition
+        id="LacherPrise"
+        component={LacherPrise}
+        durationInFrames={30 * 182}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={
+          {
+            videoSrc: "",
+            words: [],
+            schemas: [],
+            sections: [],
+            openTitle: "",
+            openTitleOutSeconds: 3,
+            endTitle: "",
+            endTitleInSeconds: 178,
+          } as LacherPriseProps
+        }
+        calculateMetadata={calculateLacherPriseMetadata}
       />
       <Composition
         id="CinematicRenderer"

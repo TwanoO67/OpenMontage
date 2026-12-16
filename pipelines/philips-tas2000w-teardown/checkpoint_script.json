@@ -1,0 +1,158 @@
+{
+  "version": "1.0",
+  "project_id": "philips-tas2000w-teardown",
+  "pipeline_type": "hybrid",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-09-16T08:01:09.673499+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "Philips TAS2000W \u2014 d\u00e9montage complet",
+      "total_duration_seconds": 477.9,
+      "sections": [
+        {
+          "id": "ch00",
+          "label": "Intro",
+          "text": "Hello ! Je vais vous faire un petit vid\u00e9o aujourd'hui pour vous monter comment je tente de d\u00e9monter une enceinte Bluetooth TAS-2000W de chez Philips. Je n'ai pas trouv\u00e9 de plan sur le net, donc je vais y aller \u00e0 la rache. Et j'esp\u00e8re que peut-\u00eatre \u00e7a aidera d'autres personnes \u00e0 pouvoir r\u00e9parer la leur gratuitement. La mienne je l'ai trouv\u00e9e dans une rivi\u00e8re, l'enseinte est cens\u00e9e \u00eatre \u00e9tanche mais pas totalement \u00e0 l'immersion. Et l\u00e0 elle est un peu en mode fant\u00f4me, elle s'allume et elle s'\u00e9teint n'importe quand donc j'esp\u00e8re pouvoir l'ouvrir, \u00e9ventuellement l\u00e0 s\u00e9cher, d\u00e9sexuider, etc. Donc voil\u00e0 \u00e0 quoi \u00e7a \u00e7a ressemble.",
+          "start_seconds": 3.0,
+          "end_seconds": 48.9,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch01",
+          "label": "1 \u2014 Par o\u00f9 ouvrir la coque",
+          "text": "Et je vais essayer du coup de l'ouvrir. Donc l\u00e0 j'ai mis mon petit ses amos sur le c\u00f4t\u00e9, \u00e7a m'a l'air d'\u00eatre l'endroit o\u00f9 ce l'endroit un peu accessible pour d\u00e9clipser. Heureusement je ne trouve pas o\u00f9 sont de placer les clips. Je vais y aller doucement, essayer de voir. Et essayer de placer des petits morceaux de cartes bancaires ou des petits clips, l\u00e0 chaque fois que j'arrive \u00e0 d\u00e9bloquer quelque chose. Rien de visible, tout m'a l'air un peu coll\u00e9. Avant les coins, j'ai eu les clips de ce c\u00f4t\u00e9. Par contre on voit bien que c'est bien plus simple d'acc\u00e9der. Si vous avez \u00e0 glisser quelque chose pour conseiller de le faire de ce c\u00f4t\u00e9, \u00e7a marche bien. De l'autre il n'y a rien. On va faire le vieil.",
+          "start_seconds": 50.5,
+          "end_seconds": 77.3,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch02",
+          "label": "2 \u2014 8 clips par c\u00f4t\u00e9",
+          "text": "Effectivement il y avait des clips de ce c\u00f4t\u00e9. L\u00e0 vous voyez le c\u00f4t\u00e9 o\u00f9 il y a les petits supports et il y en avait 8 donc de chaque c\u00f4t\u00e9 pour acc\u00e9der un genre de petit encent de passives l\u00e0, un petit caisse de r\u00e9sonance",
+          "start_seconds": 78.9,
+          "end_seconds": 104.7,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch03",
+          "label": "3 \u2014 Le radiateur passif casse",
+          "text": "Et en fait l\u00e0, par contre, \u00e7a se d\u00e9colle assez facilement. Ah merde, je l'ai p\u00e9t\u00e9. C'\u00e9tait totalement coll\u00e9. \u00c7a sent la boue \u00e0 l'int\u00e9rieur donc pas bon signe pour moi. Heureusement. Donc l\u00e0 je confirme \u00e7a, cette pi\u00e8ce, elle est totalement coll\u00e9e. L\u00e0 il va falloir trouver un moyen de r\u00e9ussir \u00e0 la d\u00e9coller pour la sortir du joint. Donc l\u00e0 vous la voyez, moi je l'ai cass\u00e9. Dommage. En fait, elle est gliss\u00e9e dans le joint et coll\u00e9e. Si vous arrivez \u00e0 faire levier un endroit, il y a peut-\u00eatre moyen de la d\u00e9coller.",
+          "start_seconds": 106.3,
+          "end_seconds": 145.0,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch04",
+          "label": "4 \u2014 Zone LED : vis, nappe, batterie",
+          "text": "Il va faire sortir de cet axe l\u00e0. Donc l\u00e0 on acc\u00e8de \u00e0 la partie \u00e0 la partie des lumi\u00e8res o\u00f9 on a du coup d\u00e9viss\u00e9 du simple cruciforme d'autres Philips. Qui ne se laisse pas faire. Troisi\u00e8me. Il fallait bien pousser en m\u00eame temps qu'on tourne. Je le fais \u00e0 la pince. Et apr\u00e8s \u00e7a vient vers l'avant. Comme \u00e7a. Et l\u00e0 on a acc\u00e8s \u00e0 une petite nappe. C'est facile \u00e0 d\u00e9solidariser. Parfait. Qu'est-ce qu'on voit pour la suite? Toujours du crucifix. OK. On y va un bloc batterie qui m'a l'air \u00e0 peu pr\u00e8s \u00e9tanche.",
+          "start_seconds": 146.6,
+          "end_seconds": 196.9,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch05",
+          "label": "5 \u2014 Autre c\u00f4t\u00e9 : l'eau sort",
+          "text": "C'est assez facile. On va voir si je m'en sors mieux pour d\u00e9clipser ce truc l\u00e0. On va penser \u00e0 quoi \u00e7a ressemble. L\u00e0, j'essaie d'attaquer au milieu. Il y a un petit acc\u00e8s. On va voir si j'arrive \u00e0 aller sous la colle. \u00c7a me permettrait peut-\u00eatre d'\u00e9viter d'ab\u00eemer ce petit tampon. La colle a l'air plus solide que le tampon. Donc pareil. Je vais aussi ab\u00eemer l\u00e0. Il va vraiment \u00eatre \u00e9tanche. J'essaie de passer en dessous. Mais avec mon lyc\u00e9samol, \u00e7a a plus tendance \u00e0 le couper. Qu'\u00e0 le d\u00e9tacher. On ouvre un autre moyen pour fermer ce truc. Pas mal, je suis arriv\u00e9. L\u00e0, j'ai de l'eau l\u00e0. J'ai sorti l'eau qui \u00e9tait dedans. C'est sur la base. Donc l\u00e0, on exc\u00e8de de l'autre c\u00f4t\u00e9. M\u00eame principe. Une petite zone pour les LED.",
+          "start_seconds": 198.5,
+          "end_seconds": 232.5,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch06",
+          "label": "6 \u2014 \u00c7a gr\u00e9sille, l'eau est sur les circuits",
+          "text": "Dans des bruits bizarres. Sur mon de l'eau, sur les circuits. \u00c7a n'a pas aim\u00e9 que je la bouge. \u00c7a gr\u00e9sit, c'est vraiment pas top. Je suis peur qu'il y ait une partie importante, style de batterie ou quoi qu'il prend, qui est pris l'eau. Si \u00e7a commence \u00e0 fumer, je vais le jeter par la fen\u00eatre.",
+          "start_seconds": 234.1,
+          "end_seconds": 255.1,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch07",
+          "label": "7 \u2014 Blocage : tout est monobloc et coll\u00e9",
+          "text": "Tout \u00e0 l'air d'\u00eatre monobloc. Acc\u00e8s aux batteries l\u00e0, que je pouvais \u00e9ventuellement d\u00e9brancher, mais m\u00eame l\u00e0, elles ont \u00e9t\u00e9 coll\u00e9es. Je suis un peu bloqu\u00e9 l\u00e0. Je vous avoue que l\u00e0, je ne vois pas trop comment je peux m'y attaquer sans tout p\u00e9ter. Je peux d\u00e9connecter les naps, mais \u00e7a ne va \u00eatre pas d\u00e9solidaris\u00e9 le reste. J'ai l'impression qu'il y avait tout petit, tout petit, ici, ici. J'ai connect\u00e9 les naps plus clairs. Donc \u00e7a, c'\u00e9tait la batterie, la premi\u00e8re qui arrive. Je ne vais pas r\u00e9ussir \u00e0 refermer apr\u00e8s. La batterie est difficilement extractive parce que tout a \u00e9t\u00e9 coll\u00e9. Tous les fils sont plein de silicone. M\u00eame la batterie est difficilement extraire. On va r\u00e9ussir \u00e0 lib\u00e9rer les fils pour pouvoir tirer de l'autre c\u00f4t\u00e9. Pour l'instant, je n'y arrive pas du tout. J'ai essay\u00e9 de creuser dans ce silicone, mais ce n'est pas bon. Evident, je ne ferai pas ab\u00eemer les c\u00e2bles. Non, en fait l\u00e0, ce n'est pas la batterie du tout. Ce n'est pas la batterie, c'est les connecteurs de charge en fait. La batterie, elle est derri\u00e8re.",
+          "start_seconds": 256.7,
+          "end_seconds": 290.1,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch08",
+          "label": "8 \u2014 Renoncer au remontage",
+          "text": "On voit pour l'instant une seule enceinte qui a l'air ici. Elle a l'oppos\u00e9 du bloc de commande, pas vraiment. Un quart de tour \u00e0 droite. De l'autre c\u00f4t\u00e9, il n'y a rien. Et l\u00e0, il n'y a que les ports de charge. Du coup, je vais peut-\u00eatre abandonner le fait de la remonter. Et je vais tout sectionner.",
+          "start_seconds": 291.7,
+          "end_seconds": 314.3,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch09",
+          "label": "9 \u2014 La housse tissu se s\u00e9pare",
+          "text": "Je passe tout autour l\u00e0, en esp\u00e9rant que peut-\u00eatre je peux d\u00e9solidariser le tissu de la partie plastique \u00e0 l'int\u00e9rieur. Ce qui me donnerait peut-\u00eatre acc\u00e8s \u00e0 d'autres vis. Ce qui m'a quand m\u00eame l'air d'\u00eatre un peu le cas, parce que si je vire \u00e7a l\u00e0... Quand je passe ces amours en dessous, il y a des trucs qui se d\u00e9collent. Ce n'est pas trop mal. Peut-\u00eatre qu'on pourra juste recoler par la suite. C'est int\u00e9ressant. \u00c7a se s\u00e9pare, c'est pas mal. Au niveau de la lani\u00e8re, on a un acc\u00e8s. On va peut-\u00eatre r\u00e9ussir \u00e0 tout d\u00e9clipser. Conception int\u00e9ressante.",
+          "start_seconds": 315.9,
+          "end_seconds": 352.1,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch10",
+          "label": "10 \u2014 Tout d\u00e9clipser, puis annoter",
+          "text": "Super, l\u00e0 on va d\u00e9clipser tout \u00e7a. Tout \u00e7a, c'est coll\u00e9 bien s\u00fbr, sinon \u00e7a ne serait pas dr\u00f4le. Mais si on fait un peu le bourrin, je pense qu'on va finir par arriver. Apr\u00e8s, on arrive \u00e0 tout sortir. Allez, pas mal. L\u00e0, vous voyez que tout est ind\u00e9pendant, mais tout \u00e9tait coll\u00e9. Et donc l\u00e0, on a acc\u00e8s \u00e0 beaucoup plus de choses de cette petite bestielle. Trop cool. Le panneau, il est aussi plut\u00f4t bien con\u00e7u. C'est propre. Je vais tout de suite anot\u00e9. Pas m'y perdre.",
+          "start_seconds": 353.7,
+          "end_seconds": 388.3,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch11",
+          "label": "11 \u2014 Vis tri\u00e9es, haut-parleur 4 \u03a9 / 10 W",
+          "text": "On a acc\u00e8s \u00e0 un peu plus de trucs de ce c\u00f4t\u00e9-l\u00e0. Quelques vis pour acc\u00e9der haut par l'heure. Vous vous entendez qui est sorti. \u00c7a explique l'\u00e9tat de mon mod\u00e8le. J'ai l'impression qu'\u00e0 peu pr\u00e8s toutes les vis utilis\u00e9es sont nous-m\u00eames. J'essaie de mettre dans des petits coins s\u00e9par\u00e9s pour pouvoir les retrouver. En cas o\u00f9 je vais tenter le remontage. Mais jusque-l\u00e0, ils ont l'air d'avoir fait \u00e7a plut\u00f4t correctement de ne pas avoir trop complexifi\u00e9 le truc. L\u00e0, on a une petite bande de colle. Je vais retirer pour essayer d'acc\u00e9der \u00e0 ce c\u00f4t\u00e9-l\u00e0 aussi. Ok, c'est enceinte. Je vais coller tout de suite en gauche, l\u00e0, en entrant. Je vais connecter la petite nappe. C'est un peu difficile d'acc\u00e9der l\u00e0, je ne sais pas trop comment. On pourrait reconnecter \u00e7a. C'est tout le petit doigt. Je vais demander aux enfants. Petit haut par l'heure. Du coup, 4 ohms, 10 watts. Je vais mettre \u00e7a le probl\u00e8me chez vous. Je pense que \u00e7a peut se retrouver facilement.",
+          "start_seconds": 389.9,
+          "end_seconds": 420.5,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        },
+        {
+          "id": "ch12",
+          "label": "12 \u2014 Le verdict : coll\u00e9 de l'int\u00e9rieur",
+          "text": "Et \u00e0 partir de l\u00e0, on peut voir que le panneau a l'air d'avoir \u00e9t\u00e9 coll\u00e9 de l'int\u00e9rieur. C'est p\u00e9nible. C'est tendance \u00e0 vouloir tout coller pour faire des designs \u00e9tanges. Au final, ils ne sont pas suffisamment \u00e9tanges parce que celle-l\u00e0, elle a quand m\u00eame de l'autre dent. Il aurait pr\u00e9f\u00e9r\u00e9, plus simple, \u00e0 d\u00e9monter et pouvoir la faire s\u00e9cher. \u00c7a, je vais laisser tranquille. Je vais essayer d'enlever cette colle. Pas mal d'eau, l\u00e0. L\u00e0, c'est le c\u00f4t\u00e9 qui a pris, je pense, les connecteurs-l\u00e0. Quand j'appuie dessus, j'ai des gouttes d'eau qui passent. Pas de top du tout pour la petite carte qui est derri\u00e8re. Heureusement. Allez, on continue. Je ne sais pas o\u00f9 je vais. Je vais quand m\u00eame, connecteur USB-USB-C. Cette fois-ci, celui-l\u00e0, il a des vis un peu plus petites. \u00c7a n'a pas du tout l'air d'\u00eatre les m\u00eames. Donc, je mets de c\u00f4t\u00e9 toutes les plaintes colles. Je vais vous demander pourquoi je gal\u00e8re autant \u00e0 enlever des vis. M\u00eame les vis ont \u00e9t\u00e9 noy\u00e9es dans la colle. On acc\u00e8de au connecteur. Du coup, j'appareil. Cette nappe a \u00e9t\u00e9 totalement coll\u00e9e au silicone.",
+          "start_seconds": 422.1,
+          "end_seconds": 471.9,
+          "speaker_directions": "narration source d'origine, non r\u00e9enregistr\u00e9e"
+        }
+      ],
+      "metadata": {
+        "anchor_sections": [
+          "ch00",
+          "ch01",
+          "ch02",
+          "ch03",
+          "ch04",
+          "ch05",
+          "ch06",
+          "ch07",
+          "ch08",
+          "ch09",
+          "ch10",
+          "ch11",
+          "ch12"
+        ],
+        "support_sections": [
+          "carton de titre",
+          "12 cartons d'\u00e9tape",
+          "carton de conclusion"
+        ],
+        "narration_sections": [
+          "narration source d'origine conserv\u00e9e int\u00e9gralement sur les plans retenus"
+        ],
+        "required_support_assets": [
+          "aucun asset g\u00e9n\u00e9r\u00e9 \u2014 cartons rendus par Remotion"
+        ],
+        "note": "Le champ text de chaque section est la transcription automatique (faster-whisper small) de la narration retenue, pas un texte \u00e9crit. Elle contient des erreurs de vocabulaire technique."
+      }
+    }
+  },
+  "style_playbook": "flat-motion-graphics",
+  "cost_snapshot": {
+    "spent_usd": 0.0,
+    "currency": "USD"
+  }
+}

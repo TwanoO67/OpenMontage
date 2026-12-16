@@ -1,0 +1,178 @@
+{
+  "version": "1.0",
+  "project_id": "lacher-prise-entreprise",
+  "pipeline_type": "hybrid",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-06-23T11:14:58.698813+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "style_playbook": "flat-motion-graphics",
+      "scenes": [
+        {
+          "id": "sc1",
+          "type": "talking_head",
+          "description": "Hook plein cadre. Lucas plein \u00e9cran. Title card d'ouverture 'LE L\u00c2CHER-PRISE en entreprise' qui s'anime in/out (0-3.2s). Sous-titres karaok\u00e9 d\u00e8s le premier mot.",
+          "start_seconds": 0.0,
+          "end_seconds": 14.6,
+          "script_section_id": "sec1",
+          "framing": "vertical 9:16, plein cadre par d\u00e9faut, PiP haut pendant les sch\u00e9mas",
+          "overlay_notes": "source: primary_full_frame; support: title_card_open, karaoke_captions"
+        },
+        {
+          "id": "sc2",
+          "type": "talking_head",
+          "description": "Charge r\u00e9elle vs charge mentale. La vid\u00e9o passe en vignette haute (PiP), sch\u00e9ma S1 'balance' s'anime en dessous : deux colonnes \u2014 Charge R\u00c9ELLE (travail visible) vs Charge MENTALE (pens\u00e9es invisibles) ; la mentale gonfle. Lower-third de section.",
+          "start_seconds": 14.6,
+          "end_seconds": 32.5,
+          "script_section_id": "sec2",
+          "framing": "vertical 9:16, plein cadre par d\u00e9faut, PiP haut pendant les sch\u00e9mas",
+          "overlay_notes": "source: pip_top; support: schema_S1, section_label, karaoke_captions"
+        },
+        {
+          "id": "sc3",
+          "type": "talking_head",
+          "description": "Exemple concret du rapport. Retour plein cadre. Lower-third 'Exemple : r\u00e9diger un rapport'. Petite incrustation anim\u00e9e d'ic\u00f4ne rapport + pens\u00e9es qui surgissent.",
+          "start_seconds": 32.5,
+          "end_seconds": 51.52,
+          "script_section_id": "sec3",
+          "framing": "vertical 9:16, plein cadre par d\u00e9faut, PiP haut pendant les sch\u00e9mas",
+          "overlay_notes": "source: primary_full_frame; support: section_label, karaoke_captions, thought_bubbles_light"
+        },
+        {
+          "id": "sc4",
+          "type": "talking_head",
+          "description": "Le cercle vicieux. PiP haut + sch\u00e9ma S2 'boucle' : 4 n\u0153uds reli\u00e9s en cycle \u2014 Pens\u00e9e automatique \u2192 \u00c9motion (frustration/stress) \u2192 D\u00e9motivation / minimum \u2192 Retours n\u00e9gatifs \u2192 (renforce la croyance, fl\u00e8che de retour). Chaque n\u0153ud s'allume au fil du discours.",
+          "start_seconds": 51.52,
+          "end_seconds": 103.93,
+          "script_section_id": "sec4",
+          "framing": "vertical 9:16, plein cadre par d\u00e9faut, PiP haut pendant les sch\u00e9mas",
+          "overlay_notes": "source: pip_top; support: schema_S2, karaoke_captions"
+        },
+        {
+          "id": "sc5",
+          "type": "talking_head",
+          "description": "La cl\u00e9 : le filtre / agent de douane. PiP haut + sch\u00e9ma S3 'filtre' : une pens\u00e9e arrive vers un poste de douane (barri\u00e8re). Crit\u00e8res v\u00e9rifi\u00e9s. Deux sorties : \u2713 je la garde / \u2715 je la laisse passer. Lucas devient 'la barri\u00e8re qui prot\u00e8ge'.",
+          "start_seconds": 103.93,
+          "end_seconds": 134.15,
+          "script_section_id": "sec5",
+          "framing": "vertical 9:16, plein cadre par d\u00e9faut, PiP haut pendant les sch\u00e9mas",
+          "overlay_notes": "source: pip_top; support: schema_S3, section_label, karaoke_captions"
+        },
+        {
+          "id": "sc6",
+          "type": "talking_head",
+          "description": "La m\u00e9thode. PiP haut + sch\u00e9ma S4 'm\u00e9thode' : 3 questions-filtre qui apparaissent en checklist \u2014 1) Est-elle n\u00e9cessaire ? 2) M'aide-t-elle \u00e0 atteindre mon objectif ? 3) Est-elle centr\u00e9e sur mes valeurs ? \u2014 puis carte 'PENS\u00c9E ALTERNATIVE' qui remplace la pens\u00e9e bloquante (ex. 'donner le meilleur de moi-m\u00eame').",
+          "start_seconds": 134.15,
+          "end_seconds": 176.92,
+          "script_section_id": "sec6",
+          "framing": "vertical 9:16, plein cadre par d\u00e9faut, PiP haut pendant les sch\u00e9mas",
+          "overlay_notes": "source: pip_top; support: schema_S4, section_label, karaoke_captions"
+        },
+        {
+          "id": "sc7",
+          "type": "talking_head",
+          "description": "Outro. Retour plein cadre. End card anim\u00e9e 'Entra\u00eene-toi \u2192 \u00e7a devient automatique' + CTA. Fondu musique.",
+          "start_seconds": 176.92,
+          "end_seconds": 182.15,
+          "script_section_id": "sec7",
+          "framing": "vertical 9:16, plein cadre par d\u00e9faut, PiP haut pendant les sch\u00e9mas",
+          "overlay_notes": "source: primary_full_frame; support: end_card, karaoke_captions"
+        }
+      ],
+      "metadata": {
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920 (upscale du source 594x848 pour rendu net)",
+        "anchor_rules": "Lucas (talking head) reste le m\u00e9dia primaire. Plein cadre par d\u00e9faut; PiP haut uniquement pendant les 4 moments de sch\u00e9ma.",
+        "support_rules": "Un seul sch\u00e9ma \u00e0 la fois. Les sch\u00e9mas clarifient l'invisible (charge mentale, boucle causale, logique de filtre, \u00e9tapes) \u2014 jamais de la d\u00e9coration gratuite.",
+        "safe_zones": {
+          "captions": "bande basse 0-18% (karaok\u00e9), toujours hors visage",
+          "schema_panel": "zone 42-86% de la hauteur quand PiP actif",
+          "pip_video": "haut, ~0-40% hauteur, coins arrondis",
+          "title_cards": "centre, plein cadre, transitoires"
+        },
+        "overlay_density_limits": "max 1 sch\u00e9ma + sous-titres + 1 label de section simultan\u00e9s",
+        "transitions": "jump-cuts secs (silence trimm\u00e9) + micro-zoom punch sur certaines coupes; sch\u00e9mas entrent en spring (scale+fade), sortent en fade rapide",
+        "render_runtime": "remotion",
+        "schema_designs": {
+          "S1": {
+            "title": "Charge r\u00e9elle vs charge mentale",
+            "layout": "deux colonnes / balance",
+            "left": {
+              "label": "CHARGE R\u00c9ELLE",
+              "sub": "le travail concret \u00e0 faire",
+              "icon": "\ud83d\udccb"
+            },
+            "right": {
+              "label": "CHARGE MENTALE",
+              "sub": "les pens\u00e9es qui tournent",
+              "icon": "\ud83e\udde0",
+              "anim": "gonfle / d\u00e9borde"
+            },
+            "punchline": "Le l\u00e2cher-prise agit sur la charge MENTALE",
+            "palette": "accent violet/indigo, neutre clair"
+          },
+          "S2": {
+            "title": "Le cercle vicieux",
+            "layout": "boucle circulaire \u00e0 4 n\u0153uds + fl\u00e8che de retour",
+            "nodes": [
+              "\ud83d\udcad Pens\u00e9e automatique ('\u00e7a sert \u00e0 rien')",
+              "\ud83d\ude1e \u00c9motion (frustration / stress)",
+              "\ud83d\udcc9 D\u00e9motivation \u2192 on en fait le minimum",
+              "\u274c Retours n\u00e9gatifs"
+            ],
+            "loop_back_label": "\u2026ce qui 'prouve' que la pens\u00e9e \u00e9tait vraie",
+            "anim": "n\u0153uds qui s'allument l'un apr\u00e8s l'autre, fl\u00e8che de bouclage en fin"
+          },
+          "S3": {
+            "title": "Le filtre (l'agent de douane)",
+            "layout": "flux gauche\u2192droite : Pens\u00e9e \u2192 [POSTE DE FILTRE] \u2192 2 sorties",
+            "gate_label": "TOI = la barri\u00e8re",
+            "outputs": [
+              {
+                "label": "Je la garde",
+                "mark": "\u2713",
+                "color": "vert"
+              },
+              {
+                "label": "Je la laisse passer",
+                "mark": "\u2715",
+                "color": "gris"
+              }
+            ],
+            "anim": "pens\u00e9e glisse vers la barri\u00e8re, scan des crit\u00e8res, tri vers une sortie"
+          },
+          "S4": {
+            "title": "La m\u00e9thode",
+            "layout": "checklist 3 questions \u2192 carte pens\u00e9e alternative",
+            "questions": [
+              "1. Cette pens\u00e9e est-elle n\u00e9cessaire ?",
+              "2. M'aide-t-elle \u00e0 atteindre mon objectif ?",
+              "3. Est-elle centr\u00e9e sur mes valeurs ?"
+            ],
+            "alternative_card": {
+              "from": "\u00ab Je n'y arriverai jamais \u00bb",
+              "to": "\u00ab Ce qui compte, c'est de donner le meilleur de moi-m\u00eame \u00bb"
+            },
+            "anim": "questions coch\u00e9es une \u00e0 une, puis swap pens\u00e9e bloquante \u2192 pens\u00e9e alternative"
+          }
+        },
+        "title_cards": {
+          "open": "LE L\u00c2CHER-PRISE\nen entreprise",
+          "section_labels": {
+            "sc2": "1 \u00b7 Charge mentale",
+            "sc3": "2 \u00b7 Exemple",
+            "sc5": "3 \u00b7 Le filtre",
+            "sc6": "4 \u00b7 La m\u00e9thode"
+          },
+          "end": "Entra\u00eene-toi \ud83d\udcaa\n\u00e7a devient automatique"
+        }
+      }
+    }
+  },
+  "style_playbook": "flat-motion-graphics"
+}
