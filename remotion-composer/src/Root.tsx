@@ -22,6 +22,7 @@ import {
   calculateLacherPriseMetadata,
 } from "./LacherPrise";
 import { SM3Hype, SM3HypeProps, calculateSM3HypeMetadata } from "./SM3Hype";
+import { SM3Short, SM3ShortProps, calculateSM3ShortMetadata } from "./SM3Short";
 
 // ---------------------------------------------------------------------------
 // Theme System — prevents every video from looking like dark fintech
@@ -168,6 +169,16 @@ export const Root: React.FC = () => {
           { clips: [], titles: [], music: [], totalSeconds: 80 } as SM3HypeProps
         }
         calculateMetadata={calculateSM3HypeMetadata}
+      />
+      <Composition
+        id="SM3Short"
+        component={SM3Short}
+        durationInFrames={30 * 45}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ clips: [], texts: [], hud: [], hudFrom: 0, intro: { start: 0, dur: 1, kicker: "", lines: [] }, end: { start: 99, lines: [], small: [] }, music: [], beat: 0.5222, dropAt: 0, totalSeconds: 45 } as SM3ShortProps}
+        calculateMetadata={calculateSM3ShortMetadata}
       />
       <Composition
         id="LacherPrise"
